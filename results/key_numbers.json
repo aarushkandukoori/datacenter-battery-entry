@@ -1,0 +1,622 @@
+{
+ "events_by_source_status": [
+  {
+   "source_dataset": "Epoch AI",
+   "event_status": "observed",
+   "n": 61
+  },
+  {
+   "source_dataset": "Epoch AI",
+   "event_status": "planned (Epoch projection)",
+   "n": 18
+  },
+  {
+   "source_dataset": "Meta data center list",
+   "event_status": "observed",
+   "n": 28
+  },
+  {
+   "source_dataset": "OpenStreetMap",
+   "event_status": "observed",
+   "n": 46
+  }
+ ],
+ "events_total": 153,
+ "events_with_location": 149,
+ "location_confidence": {
+  "high": 88,
+  "low": 35,
+  "medium": 30
+ },
+ "osm_features_all": 1880,
+ "battery_units_entered_by_2025": 1038,
+ "battery_mw_entered_by_2025": 44056.5,
+ "battery_units_planned": 607,
+ "battery_mw_planned": 74097.2,
+ "battery_mw_entered_by_year": {
+  "2018": 222.4,
+  "2019": 204.6,
+  "2020": 585.0,
+  "2021": 3433.8,
+  "2022": 4307.0,
+  "2023": 7251.3,
+  "2024": 11064.8,
+  "2025": 16375.0
+ },
+ "epoch_observed_sites_located": 61,
+ "epoch_share_with_battery_entry_2020_2025": {
+  "ba": {
+   "sites_with_any": 60,
+   "sites": 61,
+   "median_mw": 294.8
+  },
+  "county": {
+   "sites_with_any": 19,
+   "sites": 61,
+   "median_mw": 0.0
+  },
+  "r10": {
+   "sites_with_any": 11,
+   "sites": 61,
+   "median_mw": 0.0
+  },
+  "r25": {
+   "sites_with_any": 28,
+   "sites": 61,
+   "median_mw": 0.0
+  },
+  "r50": {
+   "sites_with_any": 41,
+   "sites": 61,
+   "median_mw": 5.0
+  }
+ },
+ "distinct_battery_mw_2020_2025_within_50mi_of_any_epoch_site": 9847.9,
+ "distinct_battery_units_2020_2025_within_50mi_of_any_epoch_site": 108,
+ "epoch_post_window_complete_sites": 5,
+ "epoch_sites_by_ba": {
+  "PJM": 16,
+  "ERCO": 9,
+  "MISO": 7,
+  "SWPP": 6,
+  "TVA": 4,
+  "SOCO": 4,
+  "NYIS": 2,
+  "SRP": 2,
+  "LGEE": 1,
+  "BPAT": 1,
+  "IPCO": 1,
+  "WACM": 1,
+  "PACE": 1,
+  "SCEG": 1,
+  "NEVP": 1,
+  "PNM": 1,
+  "PGE": 1,
+  "DUK": 1,
+  "AZPS": 1
+ },
+ "ba_nearest_plant_miles_median": 3.23,
+ "ba_nearest_plant_miles_max": 16.23,
+ "timing_figure_points": {
+  "epoch_first_operational": {
+   "r25": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.094
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.184
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.026
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.132
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.109
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.224
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 36,
+     "share_pct": 0.364
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 25,
+     "share_pct": 0.285
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 19,
+     "share_pct": 0.29
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 42,
+     "share_pct": 0.129
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 5,
+     "share_pct": 0.336
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 56,
+     "share_pct": 0.218
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 1,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 60,
+     "share_pct": 0.139
+    }
+   ],
+   "r50": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.094
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.292
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.394
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.349
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.452
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.697
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 36,
+     "share_pct": 0.688
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 25,
+     "share_pct": 0.74
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 19,
+     "share_pct": 0.608
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 42,
+     "share_pct": 0.568
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 5,
+     "share_pct": 1.891
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 56,
+     "share_pct": 0.596
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 1,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 60,
+     "share_pct": 0.617
+    }
+   ],
+   "county": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.094
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.177
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.092
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.167
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.26
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 61,
+     "share_pct": 0.355
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 36,
+     "share_pct": 0.466
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 25,
+     "share_pct": 0.502
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 19,
+     "share_pct": 0.384
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 42,
+     "share_pct": 0.31
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 5,
+     "share_pct": 1.646
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 56,
+     "share_pct": 0.267
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 1,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 60,
+     "share_pct": 0.284
+    }
+   ]
+  },
+  "meta_break_ground": {
+   "r25": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 0.05
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.001
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.25
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 24,
+     "share_pct": 0.034
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.02
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 2,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 5,
+     "share_pct": 0.223
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.17
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.331
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.125
+    }
+   ],
+   "r50": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.36
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 1.804
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 0.633
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.279
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.714
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 24,
+     "share_pct": 0.155
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.203
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 2,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.105
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 5,
+     "share_pct": 0.277
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.69
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.078
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.917
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.335
+    }
+   ],
+   "county": [
+    {
+     "rel_year": -6,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": -5,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": -4,
+     "kind": "observed",
+     "n": 17,
+     "share_pct": 0.05
+    },
+    {
+     "rel_year": -3,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": -2,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.22
+    },
+    {
+     "rel_year": -1,
+     "kind": "observed",
+     "n": 24,
+     "share_pct": 0.034
+    },
+    {
+     "rel_year": 0,
+     "kind": "observed",
+     "n": 23,
+     "share_pct": 0.032
+    },
+    {
+     "rel_year": 0,
+     "kind": "planned",
+     "n": 2,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 1,
+     "kind": "observed",
+     "n": 20,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 1,
+     "kind": "planned",
+     "n": 5,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 2,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.606
+    },
+    {
+     "rel_year": 2,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.0
+    },
+    {
+     "rel_year": 3,
+     "kind": "observed",
+     "n": 15,
+     "share_pct": 0.512
+    },
+    {
+     "rel_year": 3,
+     "kind": "planned",
+     "n": 11,
+     "share_pct": 0.228
+    }
+   ]
+  }
+ }
+}

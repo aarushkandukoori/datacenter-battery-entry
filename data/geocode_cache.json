@@ -1,0 +1,10290 @@
+{
+"addr|1 Community Cir, New Albany, OH 43054": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1 Community Cir, New Albany, OH 43054"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1 Meta Lp, Gallatin, TN 37066": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1 Meta Lp, Gallatin, TN 37066"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|10001 Lima Rd, Claude, TX 79019": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "10001 Lima Rd, Claude, TX 79019"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1025 Jefferson Street NW, Atlanta, GA 30318": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "ATLANTA",
+"fromAddress": "1001",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "GA",
+"streetName": "JEFFERSON",
+"suffixDirection": "NW",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "1099",
+"zip": "30318"
+},
+"coordinates": {
+"x": -84.422576064561,
+"y": 33.775662280728
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1364561001,
+"AREAWATER": 20568425,
+"BASENAME": "Fulton",
+"CENTLAT": "+33.7899616",
+"CENTLON": "-084.4676823",
+"COUNTY": "121",
+"COUNTYCC": "H1",
+"COUNTYNS": "01694833",
+"FUNCSTAT": "A",
+"GEOID": "13121",
+"INTPTLAT": "+33.7900338",
+"INTPTLON": "-084.4681816",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fulton County",
+"OBJECTID": 1222,
+"OID": "275901011086271",
+"STATE": "13"
+}
+]
+},
+"matchedAddress": "1025 JEFFERSON ST NW, ATLANTA, GA, 30318",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "639491257"
+}
+}
+],
+"input": {
+"address": {
+"address": "1025 Jefferson Street NW, Atlanta, GA 30318"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|10410 Bunge Ave, Council Bluffs, IA 51503": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "COUNCIL BLUFFS",
+"fromAddress": "10300",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "IA",
+"streetName": "BUNGE",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "AVE",
+"toAddress": "10498",
+"zip": "51503"
+},
+"coordinates": {
+"x": -95.793107634728,
+"y": 41.167418141276
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2463812995,
+"AREAWATER": 20356856,
+"BASENAME": "Pottawattamie",
+"CENTLAT": "+41.3366813",
+"CENTLON": "-095.5423487",
+"COUNTY": "155",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465266",
+"FUNCSTAT": "A",
+"GEOID": "19155",
+"INTPTLAT": "+41.3401835",
+"INTPTLON": "-095.5449053",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Pottawattamie County",
+"OBJECTID": 5,
+"OID": "27590387652197",
+"STATE": "19"
+}
+]
+},
+"matchedAddress": "10410 BUNGE AVE, COUNCIL BLUFFS, IA, 51503",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "657063569"
+}
+}
+],
+"input": {
+"address": {
+"address": "10410 Bunge Ave, Council Bluffs, IA 51503"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|105 Whiley Rd, Lancaster, OH 43130": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "LANCASTER",
+"fromAddress": "199",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "OH",
+"streetName": "WHILEY",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "1",
+"zip": "43130"
+},
+"coordinates": {
+"x": -82.683111290507,
+"y": 39.727031372056
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1306299917,
+"AREAWATER": 10869536,
+"BASENAME": "Fairfield",
+"CENTLAT": "+39.7515225",
+"CENTLON": "-082.6306244",
+"COUNTY": "045",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074035",
+"FUNCSTAT": "A",
+"GEOID": "39045",
+"INTPTLAT": "+39.7475920",
+"INTPTLON": "-082.6266850",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fairfield County",
+"OBJECTID": 142,
+"OID": "27590297098381",
+"STATE": "39"
+}
+]
+},
+"matchedAddress": "105 WHILEY RD, LANCASTER, OH, 43130",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "641766365"
+}
+}
+],
+"input": {
+"address": {
+"address": "105 Whiley Rd, Lancaster, OH 43130"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1101 Beech Rd SW, New Albany, OH 43054": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1101 Beech Rd SW, New Albany, OH 43054"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|11110 State St, Omaha, NE 68142": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "OMAHA",
+"fromAddress": "11020",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "NE",
+"streetName": "STATE",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "11198",
+"zip": "68142"
+},
+"coordinates": {
+"x": -96.088471406098,
+"y": 41.335728085545
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 845735089,
+"AREAWATER": 33157716,
+"BASENAME": "Douglas",
+"CENTLAT": "+41.2953852",
+"CENTLON": "-096.1544421",
+"COUNTY": "055",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835849",
+"FUNCSTAT": "A",
+"GEOID": "31055",
+"INTPTLAT": "+41.2970908",
+"INTPTLON": "-096.1540664",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Douglas County",
+"OBJECTID": 855,
+"OID": "27590317069824",
+"STATE": "31"
+}
+]
+},
+"matchedAddress": "11110 STATE ST, OMAHA, NE, 68142",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "656807171"
+}
+}
+],
+"input": {
+"address": {
+"address": "11110 State St, Omaha, NE 68142"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1125 Electron Ave, Berwick, PA 18603": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1125 Electron Ave, Berwick, PA 18603"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|12356 Middleton Pike, Bowling Green, OH 43402": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "BOWLING GREEN",
+"fromAddress": "12398",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "OH",
+"streetName": "MIDDLETON",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "PIKE",
+"toAddress": "12000",
+"zip": "43402"
+},
+"coordinates": {
+"x": -83.636217439419,
+"y": 41.45826725086
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1598454608,
+"AREAWATER": 8706880,
+"BASENAME": "Wood",
+"CENTLAT": "+41.3615673",
+"CENTLON": "-083.6231148",
+"COUNTY": "173",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074098",
+"FUNCSTAT": "A",
+"GEOID": "39173",
+"INTPTLAT": "+41.3601834",
+"INTPTLON": "-083.6226821",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Wood County",
+"OBJECTID": 807,
+"OID": "27590336750325",
+"STATE": "39"
+}
+]
+},
+"matchedAddress": "12356 MIDDLETON PIKE, BOWLING GREEN, OH, 43402",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "38728893"
+}
+}
+],
+"input": {
+"address": {
+"address": "12356 Middleton Pike, Bowling Green, OH 43402"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1275 N Community Cir, Eagle Mountain, UT 84005": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1275 N Community Cir, Eagle Mountain, UT 84005"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|13001 Rollins Ford Road, Bristow, VA 20136": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "BRISTOW",
+"fromAddress": "12901",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "VA",
+"streetName": "ROLLINS FORD",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "13099",
+"zip": "20136"
+},
+"coordinates": {
+"x": -77.57971701769,
+"y": 38.782544165202
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 868329511,
+"AREAWATER": 30896235,
+"BASENAME": "Prince William",
+"CENTLAT": "+38.7015226",
+"CENTLON": "-077.4774161",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480161",
+"FUNCSTAT": "A",
+"GEOID": "51153",
+"INTPTLAT": "+38.7011187",
+"INTPTLON": "-077.4795791",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Prince William County",
+"OBJECTID": 779,
+"OID": "27590285031221",
+"STATE": "51"
+}
+]
+},
+"matchedAddress": "13001 ROLLINS FORD RD, BRISTOW, VA, 20136",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "619937096"
+}
+}
+],
+"input": {
+"address": {
+"address": "13001 Rollins Ford Road, Bristow, VA 20136"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|13360 Miller Rd NW": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "13360 Miller Rd NW"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1401 Meadowville Technology Parkway, Chester, VA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "CHESTER",
+"fromAddress": "1301",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "VA",
+"streetName": "MEADOWVILLE TECHNOLOGY",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "PKWY",
+"toAddress": "1499",
+"zip": "23836"
+},
+"coordinates": {
+"x": -77.325259396826,
+"y": 37.361745240614
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1096885411,
+"AREAWATER": 34956374,
+"BASENAME": "Chesterfield",
+"CENTLAT": "+37.3785218",
+"CENTLON": "-077.5868467",
+"COUNTY": "041",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480111",
+"FUNCSTAT": "A",
+"GEOID": "51041",
+"INTPTLAT": "+37.3784338",
+"INTPTLON": "-077.5858474",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Chesterfield County",
+"OBJECTID": 1509,
+"OID": "27590328222602",
+"STATE": "51"
+}
+]
+},
+"matchedAddress": "1401 MEADOWVILLE TECHNOLOGY PKWY, CHESTER, VA, 23836",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "654993355"
+}
+}
+],
+"input": {
+"address": {
+"address": "1401 Meadowville Technology Parkway, Chester, VA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1414 Farm to Market Rd 54, Abernathy, TX 79311": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "ABERNATHY",
+"fromAddress": "1498",
+"preDirection": "",
+"preQualifier": "",
+"preType": "FM",
+"state": "TX",
+"streetName": "54",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "",
+"toAddress": "1400",
+"zip": "79311"
+},
+"coordinates": {
+"x": -101.851846241653,
+"y": 33.876229285703
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2602109493,
+"AREAWATER": 246678,
+"BASENAME": "Hale",
+"CENTLAT": "+34.0703796",
+"CENTLON": "-101.8268812",
+"COUNTY": "189",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383880",
+"FUNCSTAT": "A",
+"GEOID": "48189",
+"INTPTLAT": "+34.0684364",
+"INTPTLON": "-101.8228879",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Hale County",
+"OBJECTID": 2879,
+"OID": "27590310172226",
+"STATE": "48"
+}
+]
+},
+"matchedAddress": "1414 FM 54, ABERNATHY, TX, 79311",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "635382560"
+}
+}
+],
+"input": {
+"address": {
+"address": "1414 Farm to Market Rd 54, Abernathy, TX 79311"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|14250 W Broadway Rd, Goodyear, AZ 85338": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "14250 W Broadway Rd, Goodyear, AZ 85338"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1435 Hwy 54 W, Fayetteville, GA 30214": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "FAYETTEVILLE",
+"fromAddress": "1401",
+"preDirection": "",
+"preQualifier": "",
+"preType": "STATE RTE",
+"state": "GA",
+"streetName": "54",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "",
+"toAddress": "1501",
+"zip": "30214"
+},
+"coordinates": {
+"x": -84.525446609061,
+"y": 33.445340546204
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 504269617,
+"AREAWATER": 12765779,
+"BASENAME": "Fayette",
+"CENTLAT": "+33.4139440",
+"CENTLON": "-084.4943000",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "01687740",
+"FUNCSTAT": "A",
+"GEOID": "13113",
+"INTPTLAT": "+33.4127172",
+"INTPTLON": "-084.4939407",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fayette County",
+"OBJECTID": 193,
+"OID": "27590388462676",
+"STATE": "13"
+}
+]
+},
+"matchedAddress": "1435 STATE RTE 54, FAYETTEVILLE, GA, 30214",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "641948298"
+}
+}
+],
+"input": {
+"address": {
+"address": "1435 Hwy 54 W, Fayetteville, GA 30214"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|14436-14998 Fairview Rd, Springfield, NE 68059, USA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "SPRINGFIELD",
+"fromAddress": "14998",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "NE",
+"streetName": "FAIRVIEW",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "14448",
+"zip": "68059"
+},
+"coordinates": {
+"x": -96.147913090146,
+"y": 41.103572416149
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 616429135,
+"AREAWATER": 24664758,
+"BASENAME": "Sarpy",
+"CENTLAT": "+41.1129699",
+"CENTLON": "-096.1120332",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835898",
+"FUNCSTAT": "A",
+"GEOID": "31153",
+"INTPTLAT": "+41.1150635",
+"INTPTLON": "-096.1091254",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Sarpy County",
+"OBJECTID": 1604,
+"OID": "27590306483574",
+"STATE": "31"
+}
+]
+},
+"matchedAddress": "14998 FAIRVIEW RD, SPRINGFIELD, NE, 68059",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "654080071"
+}
+}
+],
+"input": {
+"address": {
+"address": "14436-14998 Fairview Rd, Springfield, NE 68059, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|14720 Omicron Dr, San Antonio, TX 78245": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "SAN ANTONIO",
+"fromAddress": "14700",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "TX",
+"streetName": "OMICRON",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "DR",
+"toAddress": "14898",
+"zip": "78245"
+},
+"coordinates": {
+"x": -98.788564103486,
+"y": 29.416683531254
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3212765014,
+"AREAWATER": 40484944,
+"BASENAME": "Bexar",
+"CENTLAT": "+29.4488309",
+"CENTLON": "-098.5199598",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383800",
+"FUNCSTAT": "A",
+"GEOID": "48029",
+"INTPTLAT": "+29.4486708",
+"INTPTLON": "-098.5201465",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bexar County",
+"OBJECTID": 1302,
+"OID": "27590475823262",
+"STATE": "48"
+}
+]
+},
+"matchedAddress": "14720 OMICRON DR, SAN ANTONIO, TX, 78245",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "101733477"
+}
+}
+],
+"input": {
+"address": {
+"address": "14720 Omicron Dr, San Antonio, TX 78245"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|15000 Lambda Drive, San Antonio, TX 78245": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "15000 Lambda Drive, San Antonio, TX 78245"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1525 W 43rd St S, Muskogee, OK 74401, USA": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "1525 W 43rd St S, Muskogee, OK 74401, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|155 Palmer Ln, Marble, NC 28905": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "MARBLE",
+"fromAddress": "101",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "NC",
+"streetName": "PALMER",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "LN",
+"toAddress": "199",
+"zip": "28905"
+},
+"coordinates": {
+"x": -83.914091369842,
+"y": 35.184986531552
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1179842067,
+"AREAWATER": 28813678,
+"BASENAME": "Cherokee",
+"CENTLAT": "+35.1338864",
+"CENTLON": "-084.0635446",
+"COUNTY": "039",
+"COUNTYCC": "H1",
+"COUNTYNS": "01008545",
+"FUNCSTAT": "A",
+"GEOID": "37039",
+"INTPTLAT": "+35.1371499",
+"INTPTLON": "-084.0614491",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Cherokee County",
+"OBJECTID": 2548,
+"OID": "27590757902858",
+"STATE": "37"
+}
+]
+},
+"matchedAddress": "155 PALMER LN, MARBLE, NC, 28905",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "35839316"
+}
+}
+],
+"input": {
+"address": {
+"address": "155 Palmer Ln, Marble, NC 28905"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1626 County Line Road Ridgeland, Mississippi": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "RIDGELAND",
+"fromAddress": "1614",
+"preDirection": "E",
+"preQualifier": "",
+"preType": "",
+"state": "MS",
+"streetName": "COUNTY LINE",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "1798",
+"zip": "39157"
+},
+"coordinates": {
+"x": -90.120485603023,
+"y": 32.399543508385
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1849837540,
+"AREAWATER": 72038681,
+"BASENAME": "Madison",
+"CENTLAT": "+32.6346870",
+"CENTLON": "-090.0340163",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "00695768",
+"FUNCSTAT": "A",
+"GEOID": "28089",
+"INTPTLAT": "+32.6343703",
+"INTPTLON": "-090.0341603",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Madison County",
+"OBJECTID": 1896,
+"OID": "27590674441601",
+"STATE": "28"
+}
+]
+},
+"matchedAddress": "1626 E COUNTY LINE RD, RIDGELAND, MS, 39157",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "65376626"
+}
+}
+],
+"input": {
+"address": {
+"address": "1626 County Line Road Ridgeland, Mississippi"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|175 Private Road 1604, Abilene, TX 79601, Shackelford County": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "175 Private Road 1604, Abilene, TX 79601, Shackelford County"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|1772-2396 145th St, Rosemount, MN 55068, USA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "ROSEMOUNT",
+"fromAddress": "1832",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "MN",
+"streetName": "145TH",
+"suffixDirection": "E",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "2510",
+"zip": "55068"
+},
+"coordinates": {
+"x": -93.057004685235,
+"y": 44.738819595512
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1457031073,
+"AREAWATER": 62980948,
+"BASENAME": "Dakota",
+"CENTLAT": "+44.6718022",
+"CENTLON": "-093.0654087",
+"COUNTY": "037",
+"COUNTYCC": "H1",
+"COUNTYNS": "00659464",
+"FUNCSTAT": "A",
+"GEOID": "27037",
+"INTPTLAT": "+44.6708930",
+"INTPTLON": "-093.0624813",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dakota County",
+"OBJECTID": 2267,
+"OID": "27590516837321",
+"STATE": "27"
+}
+]
+},
+"matchedAddress": "2396 145TH ST E, ROSEMOUNT, MN, 55068",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "642576366"
+}
+},
+{
+"addressComponents": {
+"city": "ROSEMOUNT",
+"fromAddress": "2398",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "MN",
+"streetName": "145TH",
+"suffixDirection": "W",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "2350",
+"zip": "55068"
+},
+"coordinates": {
+"x": -93.114894851828,
+"y": 44.739197868196
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1457031073,
+"AREAWATER": 62980948,
+"BASENAME": "Dakota",
+"CENTLAT": "+44.6718022",
+"CENTLON": "-093.0654087",
+"COUNTY": "037",
+"COUNTYCC": "H1",
+"COUNTYNS": "00659464",
+"FUNCSTAT": "A",
+"GEOID": "27037",
+"INTPTLAT": "+44.6708930",
+"INTPTLON": "-093.0624813",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dakota County",
+"OBJECTID": 2267,
+"OID": "27590516837321",
+"STATE": "27"
+}
+]
+},
+"matchedAddress": "2396 145TH ST W, ROSEMOUNT, MN, 55068",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "37921789"
+}
+}
+],
+"input": {
+"address": {
+"address": "1772-2396 145th St, Rosemount, MN 55068, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|216 Greenfield Rd, Lancaster, PA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "LANCASTER",
+"fromAddress": "216",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "PA",
+"streetName": "GREENFIELD",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "298",
+"zip": "17601"
+},
+"coordinates": {
+"x": -76.256089835306,
+"y": 40.048690305089
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2444751643,
+"AREAWATER": 103368820,
+"BASENAME": "Lancaster",
+"CENTLAT": "+40.0422984",
+"CENTLON": "-076.2475797",
+"COUNTY": "071",
+"COUNTYCC": "H1",
+"COUNTYNS": "01209181",
+"FUNCSTAT": "A",
+"GEOID": "42071",
+"INTPTLAT": "+40.0419921",
+"INTPTLON": "-076.2501980",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Lancaster County",
+"OBJECTID": 3160,
+"OID": "27590274782793",
+"STATE": "42"
+}
+]
+},
+"matchedAddress": "216 GREENFIELD RD, LANCASTER, PA, 17601",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "633077744"
+}
+}
+],
+"input": {
+"address": {
+"address": "216 Greenfield Rd, Lancaster, PA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|2205 Industrial South Rd, Dalton, GA, 30721": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "DALTON",
+"fromAddress": "2299",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "GA",
+"streetName": "INDUSTRIAL SOUTH",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "2201",
+"zip": "30721"
+},
+"coordinates": {
+"x": -84.952184746212,
+"y": 34.713506892783
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 752249549,
+"AREAWATER": 1578157,
+"BASENAME": "Whitfield",
+"CENTLAT": "+34.8055250",
+"CENTLON": "-084.9672904",
+"COUNTY": "313",
+"COUNTYCC": "H1",
+"COUNTYNS": "00353513",
+"FUNCSTAT": "A",
+"GEOID": "13313",
+"INTPTLAT": "+34.8017986",
+"INTPTLON": "-084.9684738",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Whitfield County",
+"OBJECTID": 3190,
+"OID": "2759048373072",
+"STATE": "13"
+}
+]
+},
+"matchedAddress": "2205 INDUSTRIAL SOUTH RD, DALTON, GA, 30721",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "57384314"
+}
+}
+],
+"input": {
+"address": {
+"address": "2205 Industrial South Rd, Dalton, GA, 30721"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|2300 Hallock Young Rd, Warren, OH 44481": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "WARREN",
+"fromAddress": "2398",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "OH",
+"streetName": "HALLOCK YOUNG",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "2300",
+"zip": "44481"
+},
+"coordinates": {
+"x": -80.883293483213,
+"y": 41.143721220025
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1599556450,
+"AREAWATER": 47773893,
+"BASENAME": "Trumbull",
+"CENTLAT": "+41.3169328",
+"CENTLON": "-080.7612691",
+"COUNTY": "155",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074089",
+"FUNCSTAT": "A",
+"GEOID": "39155",
+"INTPTLAT": "+41.3063744",
+"INTPTLON": "-080.7703998",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Trumbull County",
+"OBJECTID": 1401,
+"OID": "27590375031319",
+"STATE": "39"
+}
+]
+},
+"matchedAddress": "2300 HALLOCK YOUNG RD, WARREN, OH, 44481",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "117420647"
+}
+}
+],
+"input": {
+"address": {
+"address": "2300 Hallock Young Rd, Warren, OH 44481"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|2310 Eberhardt Rd, Temple, TX 76504": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "2310 Eberhardt Rd, Temple, TX 76504"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|2950 S. Litchfield Road": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "GOODYEAR",
+"fromAddress": "3044",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "AZ",
+"streetName": "LITCHFIELD",
+"suffixDirection": "",
+"suffixQualifier": "BYP",
+"suffixType": "RD",
+"toAddress": "2900",
+"zip": "85395"
+},
+"coordinates": {
+"x": -112.35932850694,
+"y": 33.479282344597
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"matchedAddress": "2950 LITCHFIELD RD BYP, GOODYEAR, AZ, 85395",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "653305337"
+}
+}
+],
+"input": {
+"address": {
+"address": "2950 S. Litchfield Road"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3231 Riverport Rd, Memphis, TN 38109": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "3231 Riverport Rd, Memphis, TN 38109"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3250 Railport Parkway, Midlothian, TX 76065": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "3250 Railport Parkway, Midlothian, TX 76065"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|330 Austin Blvd, Red Oak, TX 75154": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "RED OAK",
+"fromAddress": "300",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "TX",
+"streetName": "AUSTIN",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "BLVD",
+"toAddress": "398",
+"zip": "75154"
+},
+"coordinates": {
+"x": -96.799787783078,
+"y": 32.529975790363
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2423713410,
+"AREAWATER": 41842792,
+"BASENAME": "Ellis",
+"CENTLAT": "+32.3484009",
+"CENTLON": "-096.7946905",
+"COUNTY": "139",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383856",
+"FUNCSTAT": "A",
+"GEOID": "48139",
+"INTPTLAT": "+32.3468903",
+"INTPTLON": "-096.7969636",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ellis County",
+"OBJECTID": 2171,
+"OID": "27590297002202",
+"STATE": "48"
+}
+]
+},
+"matchedAddress": "330 AUSTIN BLVD, RED OAK, TX, 75154",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "616174609"
+}
+}
+],
+"input": {
+"address": {
+"address": "330 Austin Blvd, Red Oak, TX 75154"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3500 River Rd, The Dalles, OR": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "3500 River Rd, The Dalles, OR"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3525\u20133543 Portugee Rd, Sandston, VA 23150": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "3525\u20133543 Portugee Rd, Sandston, VA 23150"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3545 Wiseman Boulevard, San Antonio, TX 78251": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "SAN ANTONIO",
+"fromAddress": "3501",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "TX",
+"streetName": "WISEMAN",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "BLVD",
+"toAddress": "3599",
+"zip": "78251"
+},
+"coordinates": {
+"x": -98.681508657437,
+"y": 29.473182459994
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3212765014,
+"AREAWATER": 40484944,
+"BASENAME": "Bexar",
+"CENTLAT": "+29.4488309",
+"CENTLON": "-098.5199598",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383800",
+"FUNCSTAT": "A",
+"GEOID": "48029",
+"INTPTLAT": "+29.4486708",
+"INTPTLON": "-098.5201465",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bexar County",
+"OBJECTID": 1302,
+"OID": "27590475823262",
+"STATE": "48"
+}
+]
+},
+"matchedAddress": "3545 WISEMAN BLVD, SAN ANTONIO, TX, 78251",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "101733974"
+}
+}
+],
+"input": {
+"address": {
+"address": "3545 Wiseman Boulevard, San Antonio, TX 78251"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|3963 S Lincoln Ave, Vineland, New Jersey": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "VINELAND",
+"fromAddress": "3875",
+"preDirection": "S",
+"preQualifier": "",
+"preType": "",
+"state": "NJ",
+"streetName": "LINCOLN",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "AVE",
+"toAddress": "4001",
+"zip": "08361"
+},
+"coordinates": {
+"x": -75.018457282871,
+"y": 39.428192532649
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1251948167,
+"AREAWATER": 503663247,
+"BASENAME": "Cumberland",
+"CENTLAT": "+39.3280027",
+"CENTLON": "-075.1292810",
+"COUNTY": "011",
+"COUNTYCC": "H1",
+"COUNTYNS": "00882275",
+"FUNCSTAT": "A",
+"GEOID": "34011",
+"INTPTLAT": "+39.3284336",
+"INTPTLON": "-075.1216277",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Cumberland County",
+"OBJECTID": 1594,
+"OID": "27590310260900",
+"STATE": "34"
+}
+]
+},
+"matchedAddress": "3963 S LINCOLN AVE, VINELAND, NJ, 08361",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "174111615"
+}
+}
+],
+"input": {
+"address": {
+"address": "3963 S Lincoln Ave, Vineland, New Jersey"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|4250 Messenger Lp, Los Lunas, NM 87031": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "4250 Messenger Lp, Los Lunas, NM 87031"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|42575 Arcola Blvd, Sterling, VA 20166": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "42575 Arcola Blvd, Sterling, VA 20166"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|4581 Webb St, Pryor, OK 74361": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "4581 Webb St, Pryor, OK 74361"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|4755 NE Huffman St, Hillsboro, OR 97124": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "HILLSBORO",
+"fromAddress": "4701",
+"preDirection": "NE",
+"preQualifier": "",
+"preType": "",
+"state": "OR",
+"streetName": "HUFFMAN",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "4799",
+"zip": "97124"
+},
+"coordinates": {
+"x": -122.931942381381,
+"y": 45.556953477024
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1875855611,
+"AREAWATER": 6118186,
+"BASENAME": "Washington",
+"CENTLAT": "+45.5600117",
+"CENTLON": "-123.0980256",
+"COUNTY": "067",
+"COUNTYCC": "H1",
+"COUNTYNS": "01155137",
+"FUNCSTAT": "A",
+"GEOID": "41067",
+"INTPTLAT": "+45.5535419",
+"INTPTLON": "-123.0976146",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Washington County",
+"OBJECTID": 638,
+"OID": "27590245463142",
+"STATE": "41"
+}
+]
+},
+"matchedAddress": "4755 NE HUFFMAN ST, HILLSBORO, OR, 97124",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "657675696"
+}
+}
+],
+"input": {
+"address": {
+"address": "4755 NE Huffman St, Hillsboro, OR 97124"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|4800 90th St, Mount Pleasant, WI 53403": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "MOUNT PLEASANT",
+"fromAddress": "4500",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "WI",
+"streetName": "90TH",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "5398",
+"zip": "53403"
+},
+"coordinates": {
+"x": -87.894853580498,
+"y": 42.674891499261
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 861465355,
+"AREAWATER": 1190175264,
+"BASENAME": "Racine",
+"CENTLAT": "+42.7517276",
+"CENTLON": "-087.6961270",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "01581111",
+"FUNCSTAT": "A",
+"GEOID": "55101",
+"INTPTLAT": "+42.7803991",
+"INTPTLON": "-087.7715046",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Racine County",
+"OBJECTID": 2211,
+"OID": "27590486236165",
+"STATE": "55"
+}
+]
+},
+"matchedAddress": "4800 90TH ST, MOUNT PLEASANT, WI, 53403",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "77934549"
+}
+}
+],
+"input": {
+"address": {
+"address": "4800 90th St, Mount Pleasant, WI 53403"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|500 8th St, Jeffersonville, IN 47130, USA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "JEFFERSONVILLE",
+"fromAddress": "500",
+"preDirection": "E",
+"preQualifier": "",
+"preType": "",
+"state": "IN",
+"streetName": "8TH",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "ST",
+"toAddress": "598",
+"zip": "47130"
+},
+"coordinates": {
+"x": -85.739096631921,
+"y": 38.279118096229
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 964745659,
+"AREAWATER": 10694977,
+"BASENAME": "Clark",
+"CENTLAT": "+38.4772063",
+"CENTLON": "-085.7072264",
+"COUNTY": "019",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450340",
+"FUNCSTAT": "A",
+"GEOID": "18019",
+"INTPTLAT": "+38.4762174",
+"INTPTLON": "-085.7111221",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Clark County",
+"OBJECTID": 2394,
+"OID": "27590104230390",
+"STATE": "18"
+}
+]
+},
+"matchedAddress": "500 E 8TH ST, JEFFERSONVILLE, IN, 47130",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "64881881"
+}
+}
+],
+"input": {
+"address": {
+"address": "500 8th St, Jeffersonville, IN 47130, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5076 S High St, Columbus, OH 43207": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "5076 S High St, Columbus, OH 43207"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5400 Prosperity Dr NW, Toney, AL": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "5400 Prosperity Dr NW, Toney, AL"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5420 Tulane Rd, Memphis, TN 38109": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "MEMPHIS",
+"fromAddress": "5400",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "TN",
+"streetName": "TULANE",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "5798",
+"zip": "38109"
+},
+"coordinates": {
+"x": -90.042976440198,
+"y": 34.9994880087
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1949677125,
+"AREAWATER": 74570154,
+"BASENAME": "Shelby",
+"CENTLAT": "+35.1841831",
+"CENTLON": "-089.8940796",
+"COUNTY": "157",
+"COUNTYCC": "H1",
+"COUNTYNS": "01639790",
+"FUNCSTAT": "A",
+"GEOID": "47157",
+"INTPTLAT": "+35.1845529",
+"INTPTLON": "-089.8946125",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Shelby County",
+"OBJECTID": 2673,
+"OID": "27590180019484",
+"STATE": "47"
+}
+]
+},
+"matchedAddress": "5420 TULANE RD, MEMPHIS, TN, 38109",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "72922518"
+}
+}
+],
+"input": {
+"address": {
+"address": "5420 Tulane Rd, Memphis, TN 38109"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5475 Cloud Ct, Lincoln, NE 68514": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "5475 Cloud Ct, Lincoln, NE 68514"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|55001 Larrison Blvd, New Carlisle, IN 46552": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "NEW CARLISLE",
+"fromAddress": "55999",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "IN",
+"streetName": "LARRISON",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "DR",
+"toAddress": "55001",
+"zip": "46552"
+},
+"coordinates": {
+"x": -86.460524297175,
+"y": 41.693774125775
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1185646678,
+"AREAWATER": 9336373,
+"BASENAME": "St. Joseph",
+"CENTLAT": "+41.6166848",
+"CENTLON": "-086.2898730",
+"COUNTY": "141",
+"COUNTYCC": "H1",
+"COUNTYNS": "00452855",
+"FUNCSTAT": "A",
+"GEOID": "18141",
+"INTPTLAT": "+41.6177233",
+"INTPTLON": "-086.2880476",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "St. Joseph County",
+"OBJECTID": 729,
+"OID": "27590345874630",
+"STATE": "18"
+}
+]
+},
+"matchedAddress": "55001 LARRISON DR, NEW CARLISLE, IN, 46552",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "657314102"
+}
+}
+],
+"input": {
+"address": {
+"address": "55001 Larrison Blvd, New Carlisle, IN 46552"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5502 Spinks Rd, Abilene, TX 79601": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "5502 Spinks Rd, Abilene, TX 79601"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "CEDAR RAPIDS",
+"fromAddress": "5400",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "IA",
+"streetName": "EDGEWOOD",
+"suffixDirection": "SW",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "5998",
+"zip": "52404"
+},
+"coordinates": {
+"x": -91.715629615019,
+"y": 41.921946128019
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1857054773,
+"AREAWATER": 19828878,
+"BASENAME": "Linn",
+"CENTLAT": "+42.0787895",
+"CENTLON": "-091.5990218",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465245",
+"FUNCSTAT": "A",
+"GEOID": "19113",
+"INTPTLAT": "+42.0760741",
+"INTPTLON": "-091.5962062",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Linn County",
+"OBJECTID": 392,
+"OID": "27590362163629",
+"STATE": "19"
+}
+]
+},
+"matchedAddress": "5800 EDGEWOOD RD SW, CEDAR RAPIDS, IA, 52404",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "641851472"
+}
+}
+],
+"input": {
+"address": {
+"address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|5855 SW Kerry St, Cumming, IA 50061": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "5855 SW Kerry St, Cumming, IA 50061"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|6000 Technology Blvd, Sandston, VA 23150": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "6000 Technology Blvd, Sandston, VA 23150"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|601 Kuna Mora Rd,  Kuna ID 83634": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "KUNA",
+"fromAddress": "1229",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "ID",
+"streetName": "KUNA MORA",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "1",
+"zip": "83634"
+},
+"coordinates": {
+"x": -116.421077193242,
+"y": 43.459233402117
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2725324952,
+"AREAWATER": 22028760,
+"BASENAME": "Ada",
+"CENTLAT": "+43.4507085",
+"CENTLON": "-116.2408880",
+"COUNTY": "001",
+"COUNTYCC": "H1",
+"COUNTYNS": "00395066",
+"FUNCSTAT": "A",
+"GEOID": "16001",
+"INTPTLAT": "+43.4514764",
+"INTPTLON": "-116.2443759",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ada County",
+"OBJECTID": 96,
+"OID": "27590339374049",
+"STATE": "16"
+}
+]
+},
+"matchedAddress": "601 KUNA MORA RD, KUNA, ID, 83634",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "643338330"
+}
+}
+],
+"input": {
+"address": {
+"address": "601 Kuna Mora Rd,  Kuna ID 83634"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|6015 Adams Center Road, Fort Wayne, IN 46806": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "FORT WAYNE",
+"fromAddress": "5801",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "IN",
+"streetName": "ADAMS CENTER",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "6677",
+"zip": "46816"
+},
+"coordinates": {
+"x": -85.057768391974,
+"y": 41.031166579954
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1702000555,
+"AREAWATER": 7347951,
+"BASENAME": "Allen",
+"CENTLAT": "+41.0908116",
+"CENTLON": "-085.0665680",
+"COUNTY": "003",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450402",
+"FUNCSTAT": "A",
+"GEOID": "18003",
+"INTPTLAT": "+41.0911322",
+"INTPTLON": "-085.0711206",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Allen County",
+"OBJECTID": 2069,
+"OID": "2759062868403",
+"STATE": "18"
+}
+]
+},
+"matchedAddress": "6015 ADAMS CENTER RD, FORT WAYNE, IN, 46816",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "654830640"
+}
+}
+],
+"input": {
+"address": {
+"address": "6015 Adams Center Road, Fort Wayne, IN 46806"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|6030\u20136070 Technology Blvd, Sandston, VA 23150": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "6030\u20136070 Technology Blvd, Sandston, VA 23150"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|6200 76th Ave SW, Fairfax, IA 52228": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "FAIRFAX",
+"fromAddress": "6316",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "IA",
+"streetName": "76TH",
+"suffixDirection": "SW",
+"suffixQualifier": "",
+"suffixType": "AVE",
+"toAddress": "6068",
+"zip": "52228"
+},
+"coordinates": {
+"x": -91.751082222284,
+"y": 41.905594293137
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1857054773,
+"AREAWATER": 19828878,
+"BASENAME": "Linn",
+"CENTLAT": "+42.0787895",
+"CENTLON": "-091.5990218",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465245",
+"FUNCSTAT": "A",
+"GEOID": "19113",
+"INTPTLAT": "+42.0760741",
+"INTPTLON": "-091.5962062",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Linn County",
+"OBJECTID": 392,
+"OID": "27590362163629",
+"STATE": "19"
+}
+]
+},
+"matchedAddress": "6200 76TH AVE SW, FAIRFAX, IA, 52228",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "654856646"
+}
+}
+],
+"input": {
+"address": {
+"address": "6200 76th Ave SW, Fairfax, IA 52228"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|652 E Hyperscale Way, Eagle Mountain, UT 84013": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "652 E Hyperscale Way, Eagle Mountain, UT 84013"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|7601 State Hwy 105, Trenton, SC 29847, USA": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "7601 State Hwy 105, Trenton, SC 29847, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|7725 Lake Rd, Barker, NY 14012": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "BARKER",
+"fromAddress": "7899",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "NY",
+"streetName": "LAKE",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "7701",
+"zip": "14012"
+},
+"coordinates": {
+"x": -78.603357217695,
+"y": 43.348940357577
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1352876142,
+"AREAWATER": 1598772310,
+"BASENAME": "Niagara",
+"CENTLAT": "+43.3358900",
+"CENTLON": "-078.7709069",
+"COUNTY": "063",
+"COUNTYCC": "H1",
+"COUNTYNS": "00974130",
+"FUNCSTAT": "A",
+"GEOID": "36063",
+"INTPTLAT": "+43.2726719",
+"INTPTLON": "-078.8129431",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Niagara County",
+"OBJECTID": 2090,
+"OID": "27590106178348",
+"STATE": "36"
+}
+]
+},
+"matchedAddress": "7725 LAKE RD, BARKER, NY, 14012",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "605133178"
+}
+}
+],
+"input": {
+"address": {
+"address": "7725 Lake Rd, Barker, NY 14012"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|8171 Jim Christal Rd, Denton, TX 76207": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "8171 Jim Christal Rd, Denton, TX 76207"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|9590 Hornbaker Rd, Manassas, VA 20109": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "MANASSAS",
+"fromAddress": "9512",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "VA",
+"streetName": "HORNBAKER",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "RD",
+"toAddress": "10542",
+"zip": "20109"
+},
+"coordinates": {
+"x": -77.535848480473,
+"y": 38.749819262609
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 868329511,
+"AREAWATER": 30896235,
+"BASENAME": "Prince William",
+"CENTLAT": "+38.7015226",
+"CENTLON": "-077.4774161",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480161",
+"FUNCSTAT": "A",
+"GEOID": "51153",
+"INTPTLAT": "+38.7011187",
+"INTPTLON": "-077.4795791",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Prince William County",
+"OBJECTID": 779,
+"OID": "27590285031221",
+"STATE": "51"
+}
+]
+},
+"matchedAddress": "9590 HORNBAKER RD, MANASSAS, VA, 20109",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "207157354"
+}
+}
+],
+"input": {
+"address": {
+"address": "9590 Hornbaker Rd, Manassas, VA 20109"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|9685 87th Ave SE, Ellendale, ND 58436": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "ELLENDALE",
+"fromAddress": "9699",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "ND",
+"streetName": "87TH",
+"suffixDirection": "SE",
+"suffixQualifier": "",
+"suffixType": "AVE",
+"toAddress": "9601",
+"zip": "58436"
+},
+"coordinates": {
+"x": -98.568735689845,
+"y": 46.00614270139
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2930554389,
+"AREAWATER": 27619630,
+"BASENAME": "Dickey",
+"CENTLAT": "+46.1103098",
+"CENTLON": "-098.5046997",
+"COUNTY": "021",
+"COUNTYCC": "H1",
+"COUNTYNS": "01035622",
+"FUNCSTAT": "A",
+"GEOID": "38021",
+"INTPTLAT": "+46.1077559",
+"INTPTLON": "-098.4965182",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dickey County",
+"OBJECTID": 1972,
+"OID": "27590291217317",
+"STATE": "38"
+}
+]
+},
+"matchedAddress": "9685 87TH AVE SE, ELLENDALE, ND, 58436",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "204417402"
+}
+}
+],
+"input": {
+"address": {
+"address": "9685 87th Ave SE, Ellendale, ND 58436"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|984 County Road 112, Afton, TX 79220": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "AFTON",
+"fromAddress": "998",
+"preDirection": "",
+"preQualifier": "",
+"preType": "CO RD",
+"state": "TX",
+"streetName": "112",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "",
+"toAddress": "900",
+"zip": "79220"
+},
+"coordinates": {
+"x": -100.867098637288,
+"y": 33.780638980867
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2335454677,
+"AREAWATER": 9057846,
+"BASENAME": "Dickens",
+"CENTLAT": "+33.6165243",
+"CENTLON": "-100.7788609",
+"COUNTY": "125",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383848",
+"FUNCSTAT": "A",
+"GEOID": "48125",
+"INTPTLAT": "+33.6153625",
+"INTPTLON": "-100.7876176",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dickens County",
+"OBJECTID": 753,
+"OID": "27590185718184",
+"STATE": "48"
+}
+]
+},
+"matchedAddress": "984 CO RD 112, AFTON, TX, 79220",
+"tigerLine": {
+"side": "L",
+"tigerLineId": "186144007"
+}
+}
+],
+"input": {
+"address": {
+"address": "984 County Road 112, Afton, TX 79220"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|Amazon Data Services Inc, Madison Mega Site Nissan Parkway and Highway 22 Canton, Mississippi Madison County": null,
+"addr|Cheyenne, WY 82007, USA": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "Cheyenne, WY 82007, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|Co Rd 42, Montgomery, AL 36105, USA": {
+"result": {
+"addressMatches": [
+{
+"addressComponents": {
+"city": "MONTGOMERY",
+"fromAddress": "2",
+"preDirection": "",
+"preQualifier": "",
+"preType": "",
+"state": "AL",
+"streetName": "COUNTY",
+"suffixDirection": "",
+"suffixQualifier": "",
+"suffixType": "CT",
+"toAddress": "198",
+"zip": "36105"
+},
+"coordinates": {
+"x": -86.363511872502,
+"y": 32.26499674362
+},
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2034060017,
+"AREAWATER": 37702560,
+"BASENAME": "Montgomery",
+"CENTLAT": "+32.2201322",
+"CENTLON": "-086.2075443",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "00161577",
+"FUNCSTAT": "A",
+"GEOID": "01101",
+"INTPTLAT": "+32.2028812",
+"INTPTLON": "-086.2044615",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Montgomery County",
+"OBJECTID": 450,
+"OID": "27590358285309",
+"STATE": "01"
+}
+]
+},
+"matchedAddress": "42 COUNTY CT, MONTGOMERY, AL, 36105",
+"tigerLine": {
+"side": "R",
+"tigerLineId": "1546747"
+}
+}
+],
+"input": {
+"address": {
+"address": "Co Rd 42, Montgomery, AL 36105, USA"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|Holly Ridge, LA 71269": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "Holly Ridge, LA 71269"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"addr|PM7P+P3, St. Francisville, LA 70775": {
+"result": {
+"addressMatches": [],
+"input": {
+"address": {
+"address": "PM7P+P3, St. Francisville, LA 70775"
+},
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|25.79898|-80.19710": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 4920961268,
+"AREAWATER": 1267351713,
+"BASENAME": "Miami-Dade",
+"CENTLAT": "+25.6103779",
+"CENTLON": "-080.5055956",
+"COUNTY": "086",
+"COUNTYCC": "H1",
+"COUNTYNS": "00295755",
+"FUNCSTAT": "A",
+"GEOID": "12086",
+"INTPTLAT": "+25.6139599",
+"INTPTLON": "-080.5019015",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Miami-Dade County",
+"OBJECTID": 901,
+"OID": "27590385017141",
+"STATE": "12"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -80.197098,
+"y": 25.798978
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|28.09470|-99.05554": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3850545747,
+"AREAWATER": 19503739,
+"BASENAME": "La Salle",
+"CENTLAT": "+28.3449024",
+"CENTLON": "-099.0996759",
+"COUNTY": "283",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383924",
+"FUNCSTAT": "A",
+"GEOID": "48283",
+"INTPTLAT": "+28.3510976",
+"INTPTLON": "-099.0967743",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "La Salle County",
+"OBJECTID": 756,
+"OID": "27590352098620",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -99.055539,
+"y": 28.094701
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|29.41668|-98.78856": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3212765014,
+"AREAWATER": 40484944,
+"BASENAME": "Bexar",
+"CENTLAT": "+29.4488309",
+"CENTLON": "-098.5199598",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383800",
+"FUNCSTAT": "A",
+"GEOID": "48029",
+"INTPTLAT": "+29.4486708",
+"INTPTLON": "-098.5201465",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bexar County",
+"OBJECTID": 1302,
+"OID": "27590475823262",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -98.788564,
+"y": 29.416684
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|29.46281|-98.52464": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3212765014,
+"AREAWATER": 40484944,
+"BASENAME": "Bexar",
+"CENTLAT": "+29.4488309",
+"CENTLON": "-098.5199598",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383800",
+"FUNCSTAT": "A",
+"GEOID": "48029",
+"INTPTLAT": "+29.4486708",
+"INTPTLON": "-098.5201465",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bexar County",
+"OBJECTID": 1302,
+"OID": "27590475823262",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -98.524635,
+"y": 29.462809
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|29.47318|-98.68151": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 3212765014,
+"AREAWATER": 40484944,
+"BASENAME": "Bexar",
+"CENTLAT": "+29.4488309",
+"CENTLON": "-098.5199598",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383800",
+"FUNCSTAT": "A",
+"GEOID": "48029",
+"INTPTLAT": "+29.4486708",
+"INTPTLON": "-098.5201465",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bexar County",
+"OBJECTID": 1302,
+"OID": "27590475823262",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -98.681509,
+"y": 29.473182
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|29.61356|-82.80689": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 905705561,
+"AREAWATER": 14362143,
+"BASENAME": "Gilchrist",
+"CENTLAT": "+29.7257682",
+"CENTLON": "-082.8003631",
+"COUNTY": "041",
+"COUNTYCC": "H1",
+"COUNTYNS": "00303633",
+"FUNCSTAT": "A",
+"GEOID": "12041",
+"INTPTLAT": "+29.6997176",
+"INTPTLON": "-082.7843559",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Gilchrist County",
+"OBJECTID": 897,
+"OID": "2759046589765",
+"STATE": "12"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.806892,
+"y": 29.613561
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|30.78423|-91.37642": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1044331354,
+"AREAWATER": 59004825,
+"BASENAME": "West Feliciana",
+"CENTLAT": "+30.8797628",
+"CENTLON": "-091.4199892",
+"COUNTY": "125",
+"COUNTYCC": "H1",
+"COUNTYNS": "00559584",
+"FUNCSTAT": "A",
+"GEOID": "22125",
+"INTPTLAT": "+30.8733639",
+"INTPTLON": "-091.4217760",
+"LSADC": "15",
+"MTFCC": "G4020",
+"NAME": "West Feliciana Parish",
+"OBJECTID": 750,
+"OID": "2759076318816",
+"STATE": "22"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -91.376417,
+"y": 30.784234
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|30.79124|-96.98440": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2632375318,
+"AREAWATER": 11805499,
+"BASENAME": "Milam",
+"CENTLAT": "+30.7862144",
+"CENTLON": "-096.9769376",
+"COUNTY": "331",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383951",
+"FUNCSTAT": "A",
+"GEOID": "48331",
+"INTPTLAT": "+30.7912420",
+"INTPTLON": "-096.9843946",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Milam County",
+"OBJECTID": 2723,
+"OID": "275901042208457",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.984395,
+"y": 30.791242
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|31.10494|-97.38851": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2729423410,
+"AREAWATER": 94370337,
+"BASENAME": "Bell",
+"CENTLAT": "+31.0373444",
+"CENTLON": "-097.4787564",
+"COUNTY": "027",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383799",
+"FUNCSTAT": "A",
+"GEOID": "48027",
+"INTPTLAT": "+31.0370095",
+"INTPTLON": "-097.4796349",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Bell County",
+"OBJECTID": 2836,
+"OID": "27590478137441",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -97.388512,
+"y": 31.104936
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|31.79600|-106.64200": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 9863137637,
+"AREAWATER": 17594321,
+"BASENAME": "Do\u00f1a Ana",
+"CENTLAT": "+32.3518855",
+"CENTLON": "-106.8331748",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00929109",
+"FUNCSTAT": "A",
+"GEOID": "35013",
+"INTPTLAT": "+32.3465054",
+"INTPTLON": "-106.8353192",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Do\u00f1a Ana County",
+"OBJECTID": 2106,
+"OID": "27590291873874",
+"STATE": "35"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.642,
+"y": 31.796
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|31.80552|-106.69893": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 9863137637,
+"AREAWATER": 17594321,
+"BASENAME": "Do\u00f1a Ana",
+"CENTLAT": "+32.3518855",
+"CENTLON": "-106.8331748",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00929109",
+"FUNCSTAT": "A",
+"GEOID": "35013",
+"INTPTLAT": "+32.3465054",
+"INTPTLON": "-106.8353192",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Do\u00f1a Ana County",
+"OBJECTID": 2106,
+"OID": "27590291873874",
+"STATE": "35"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.698928,
+"y": 31.805525
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|31.84778|-106.43111": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2625018762,
+"AREAWATER": 4548528,
+"BASENAME": "El Paso",
+"CENTLAT": "+31.7684878",
+"CENTLON": "-106.2345559",
+"COUNTY": "141",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383855",
+"FUNCSTAT": "A",
+"GEOID": "48141",
+"INTPTLAT": "+31.7621999",
+"INTPTLON": "-106.2413745",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "El Paso County",
+"OBJECTID": 612,
+"OID": "27590472869186",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.431106,
+"y": 31.84778
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.26500|-86.36351": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2034060017,
+"AREAWATER": 37702560,
+"BASENAME": "Montgomery",
+"CENTLAT": "+32.2201322",
+"CENTLON": "-086.2075443",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "00161577",
+"FUNCSTAT": "A",
+"GEOID": "01101",
+"INTPTLAT": "+32.2028812",
+"INTPTLON": "-086.2044615",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Montgomery County",
+"OBJECTID": 450,
+"OID": "27590358285309",
+"STATE": "01"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.363512,
+"y": 32.264997
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.28605|-106.74453": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 9863137637,
+"AREAWATER": 17594321,
+"BASENAME": "Do\u00f1a Ana",
+"CENTLAT": "+32.3518855",
+"CENTLON": "-106.8331748",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00929109",
+"FUNCSTAT": "A",
+"GEOID": "35013",
+"INTPTLAT": "+32.3465054",
+"INTPTLON": "-106.8353192",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Do\u00f1a Ana County",
+"OBJECTID": 2106,
+"OID": "27590291873874",
+"STATE": "35"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.744529,
+"y": 32.286048
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.39954|-90.12049": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1849837540,
+"AREAWATER": 72038681,
+"BASENAME": "Madison",
+"CENTLAT": "+32.6346870",
+"CENTLON": "-090.0340163",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "00695768",
+"FUNCSTAT": "A",
+"GEOID": "28089",
+"INTPTLAT": "+32.6343703",
+"INTPTLON": "-090.0341603",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Madison County",
+"OBJECTID": 1896,
+"OID": "27590674441601",
+"STATE": "28"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -90.120486,
+"y": 32.399544
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.41316|-91.74835": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1439031392,
+"AREAWATER": 22771219,
+"BASENAME": "Richland",
+"CENTLAT": "+32.4177141",
+"CENTLON": "-091.7637423",
+"COUNTY": "083",
+"COUNTYCC": "H1",
+"COUNTYNS": "00559481",
+"FUNCSTAT": "A",
+"GEOID": "22083",
+"INTPTLAT": "+32.4131580",
+"INTPTLON": "-091.7483534",
+"LSADC": "15",
+"MTFCC": "G4020",
+"NAME": "Richland Parish",
+"OBJECTID": 1886,
+"OID": "2759070832063",
+"STATE": "22"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -91.748353,
+"y": 32.413158
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.44010|-97.06092": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2423713410,
+"AREAWATER": 41842792,
+"BASENAME": "Ellis",
+"CENTLAT": "+32.3484009",
+"CENTLON": "-096.7946905",
+"COUNTY": "139",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383856",
+"FUNCSTAT": "A",
+"GEOID": "48139",
+"INTPTLAT": "+32.3468903",
+"INTPTLON": "-096.7969636",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ellis County",
+"OBJECTID": 2171,
+"OID": "27590297002202",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -97.06092,
+"y": 32.440104
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.45451|-99.73815": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2371228264,
+"AREAWATER": 9760311,
+"BASENAME": "Taylor",
+"CENTLAT": "+32.3013880",
+"CENTLON": "-099.8901231",
+"COUNTY": "441",
+"COUNTYCC": "H1",
+"COUNTYNS": "01384006",
+"FUNCSTAT": "A",
+"GEOID": "48441",
+"INTPTLAT": "+32.2971255",
+"INTPTLON": "-099.8904299",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Taylor County",
+"OBJECTID": 1071,
+"OID": "27590710087863",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -99.738147,
+"y": 32.454514
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.46944|-96.99067": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2423713410,
+"AREAWATER": 41842792,
+"BASENAME": "Ellis",
+"CENTLAT": "+32.3484009",
+"CENTLON": "-096.7946905",
+"COUNTY": "139",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383856",
+"FUNCSTAT": "A",
+"GEOID": "48139",
+"INTPTLAT": "+32.3468903",
+"INTPTLON": "-096.7969636",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ellis County",
+"OBJECTID": 2171,
+"OID": "27590297002202",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.99067,
+"y": 32.469436
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.52998|-96.79979": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2423713410,
+"AREAWATER": 41842792,
+"BASENAME": "Ellis",
+"CENTLAT": "+32.3484009",
+"CENTLON": "-096.7946905",
+"COUNTY": "139",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383856",
+"FUNCSTAT": "A",
+"GEOID": "48139",
+"INTPTLAT": "+32.3468903",
+"INTPTLON": "-096.7969636",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ellis County",
+"OBJECTID": 2171,
+"OID": "27590297002202",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.799788,
+"y": 32.529976
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.59842|-90.03219": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1849837540,
+"AREAWATER": 72038681,
+"BASENAME": "Madison",
+"CENTLAT": "+32.6346870",
+"CENTLON": "-090.0340163",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "00695768",
+"FUNCSTAT": "A",
+"GEOID": "28089",
+"INTPTLAT": "+32.6343703",
+"INTPTLON": "-090.0341603",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Madison County",
+"OBJECTID": 1896,
+"OID": "27590674441601",
+"STATE": "28"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -90.032191,
+"y": 32.598419
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|32.98378|-97.25933": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2241375331,
+"AREAWATER": 99387546,
+"BASENAME": "Tarrant",
+"CENTLAT": "+32.7718348",
+"CENTLON": "-097.2911314",
+"COUNTY": "439",
+"COUNTYCC": "H1",
+"COUNTYNS": "01384005",
+"FUNCSTAT": "A",
+"GEOID": "48439",
+"INTPTLAT": "+32.7721191",
+"INTPTLON": "-097.2912241",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Tarrant County",
+"OBJECTID": 1472,
+"OID": "275901921448120",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -97.259335,
+"y": 32.983783
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.21745|-97.14135": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2274391019,
+"AREAWATER": 190747364,
+"BASENAME": "Denton",
+"CENTLAT": "+33.2054638",
+"CENTLON": "-097.1168260",
+"COUNTY": "121",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383847",
+"FUNCSTAT": "A",
+"GEOID": "48121",
+"INTPTLAT": "+33.2051320",
+"INTPTLON": "-097.1211403",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Denton County",
+"OBJECTID": 177,
+"OID": "27590179404042",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -97.141346,
+"y": 33.217449
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.25403|-112.36647": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -112.366472,
+"y": 33.254031
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.34703|-111.60414": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -111.604142,
+"y": 33.347033
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.40063|-111.71649": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -111.716487,
+"y": 33.400626
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.44534|-84.52545": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 504269617,
+"AREAWATER": 12765779,
+"BASENAME": "Fayette",
+"CENTLAT": "+33.4139440",
+"CENTLON": "-084.4943000",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "01687740",
+"FUNCSTAT": "A",
+"GEOID": "13113",
+"INTPTLAT": "+33.4127172",
+"INTPTLON": "-084.4939407",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fayette County",
+"OBJECTID": 193,
+"OID": "27590388462676",
+"STATE": "13"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -84.525447,
+"y": 33.445341
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.47928|-112.35933": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -112.359329,
+"y": 33.479282
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.53159|-81.72507": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2773039742,
+"AREAWATER": 24554954,
+"BASENAME": "Aiken",
+"CENTLAT": "+33.5441816",
+"CENTLON": "-081.6349133",
+"COUNTY": "003",
+"COUNTYCC": "H1",
+"COUNTYNS": "01247979",
+"FUNCSTAT": "A",
+"GEOID": "45003",
+"INTPTLAT": "+33.5500693",
+"INTPTLON": "-081.6329101",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Aiken County",
+"OBJECTID": 1383,
+"OID": "27590209236366",
+"STATE": "45"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -81.725073,
+"y": 33.531594
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.60139|-83.70543": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 709175827,
+"AREAWATER": 13946234,
+"BASENAME": "Newton",
+"CENTLAT": "+33.5550149",
+"CENTLON": "-083.8501906",
+"COUNTY": "217",
+"COUNTYCC": "H1",
+"COUNTYNS": "01673547",
+"FUNCSTAT": "A",
+"GEOID": "13217",
+"INTPTLAT": "+33.5527507",
+"INTPTLON": "-083.8513597",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Newton County",
+"OBJECTID": 2511,
+"OID": "27590110353949",
+"STATE": "13"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -83.705426,
+"y": 33.601386
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.65905|-112.11116": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 23833172607,
+"AREAWATER": 62006320,
+"BASENAME": "Maricopa",
+"CENTLAT": "+33.3483268",
+"CENTLON": "-112.4932091",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "00037026",
+"FUNCSTAT": "A",
+"GEOID": "04013",
+"INTPTLAT": "+33.3451756",
+"INTPTLON": "-112.4989296",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Maricopa County",
+"OBJECTID": 2691,
+"OID": "275901230330570",
+"STATE": "04"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -112.111159,
+"y": 33.659055
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.74056|-81.84094": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1296776318,
+"AREAWATER": 16307327,
+"BASENAME": "Edgefield",
+"CENTLAT": "+33.7721565",
+"CENTLON": "-081.9664423",
+"COUNTY": "037",
+"COUNTYCC": "H1",
+"COUNTYNS": "01247999",
+"FUNCSTAT": "A",
+"GEOID": "45037",
+"INTPTLAT": "+33.7794526",
+"INTPTLON": "-081.9596367",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Edgefield County",
+"OBJECTID": 221,
+"OID": "27590221175361",
+"STATE": "45"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -81.840937,
+"y": 33.740557
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.77566|-84.42258": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1364561001,
+"AREAWATER": 20568425,
+"BASENAME": "Fulton",
+"CENTLAT": "+33.7899616",
+"CENTLON": "-084.4676823",
+"COUNTY": "121",
+"COUNTYCC": "H1",
+"COUNTYNS": "01694833",
+"FUNCSTAT": "A",
+"GEOID": "13121",
+"INTPTLAT": "+33.7900338",
+"INTPTLON": "-084.4681816",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fulton County",
+"OBJECTID": 1222,
+"OID": "275901011086271",
+"STATE": "13"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -84.422576,
+"y": 33.775662
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.78064|-100.86710": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2335454677,
+"AREAWATER": 9057846,
+"BASENAME": "Dickens",
+"CENTLAT": "+33.6165243",
+"CENTLON": "-100.7788609",
+"COUNTY": "125",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383848",
+"FUNCSTAT": "A",
+"GEOID": "48125",
+"INTPTLAT": "+33.6153625",
+"INTPTLON": "-100.7876176",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dickens County",
+"OBJECTID": 753,
+"OID": "27590185718184",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -100.867099,
+"y": 33.780639
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|33.87623|-101.85185": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2602109493,
+"AREAWATER": 246678,
+"BASENAME": "Hale",
+"CENTLAT": "+34.0703796",
+"CENTLON": "-101.8268812",
+"COUNTY": "189",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383880",
+"FUNCSTAT": "A",
+"GEOID": "48189",
+"INTPTLAT": "+34.0684364",
+"INTPTLON": "-101.8228879",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Hale County",
+"OBJECTID": 2879,
+"OID": "27590310172226",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -101.851846,
+"y": 33.876229
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.69772|-86.67667": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2076319384,
+"AREAWATER": 28603244,
+"BASENAME": "Madison",
+"CENTLAT": "+34.7629393",
+"CENTLON": "-086.5501764",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "00161570",
+"FUNCSTAT": "A",
+"GEOID": "01089",
+"INTPTLAT": "+34.7647203",
+"INTPTLON": "-086.5520863",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Madison County",
+"OBJECTID": 1253,
+"OID": "2759065843265",
+"STATE": "01"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.67667,
+"y": 34.69772
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.71351|-84.95218": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 752249549,
+"AREAWATER": 1578157,
+"BASENAME": "Whitfield",
+"CENTLAT": "+34.8055250",
+"CENTLON": "-084.9672904",
+"COUNTY": "313",
+"COUNTYCC": "H1",
+"COUNTYNS": "00353513",
+"FUNCSTAT": "A",
+"GEOID": "13313",
+"INTPTLAT": "+34.8017986",
+"INTPTLON": "-084.9684738",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Whitfield County",
+"OBJECTID": 3190,
+"OID": "2759048373072",
+"STATE": "13"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -84.952185,
+"y": 34.713507
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.80087|-106.78869": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2762784378,
+"AREAWATER": 2830008,
+"BASENAME": "Valencia",
+"CENTLAT": "+34.7155117",
+"CENTLON": "-106.8088929",
+"COUNTY": "061",
+"COUNTYCC": "H1",
+"COUNTYNS": "00933052",
+"FUNCSTAT": "A",
+"GEOID": "35061",
+"INTPTLAT": "+34.7168404",
+"INTPTLON": "-106.8065821",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Valencia County",
+"OBJECTID": 683,
+"OID": "27590493509111",
+"STATE": "35"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.788691,
+"y": 34.80087
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.82584|-106.78249": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2762784378,
+"AREAWATER": 2830008,
+"BASENAME": "Valencia",
+"CENTLAT": "+34.7155117",
+"CENTLON": "-106.8088929",
+"COUNTY": "061",
+"COUNTYCC": "H1",
+"COUNTYNS": "00933052",
+"FUNCSTAT": "A",
+"GEOID": "35061",
+"INTPTLAT": "+34.7168404",
+"INTPTLON": "-106.8065821",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Valencia County",
+"OBJECTID": 683,
+"OID": "27590493509111",
+"STATE": "35"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -106.782488,
+"y": 34.825842
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.84044|-86.62883": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2076319384,
+"AREAWATER": 28603244,
+"BASENAME": "Madison",
+"CENTLAT": "+34.7629393",
+"CENTLON": "-086.5501764",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "00161570",
+"FUNCSTAT": "A",
+"GEOID": "01089",
+"INTPTLAT": "+34.7647203",
+"INTPTLON": "-086.5520863",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Madison County",
+"OBJECTID": 1253,
+"OID": "2759065843265",
+"STATE": "01"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.628825,
+"y": 34.840441
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.91466|-85.74837": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2792044611,
+"AREAWATER": 126334704,
+"BASENAME": "Jackson",
+"CENTLAT": "+34.7793716",
+"CENTLON": "-085.9994009",
+"COUNTY": "071",
+"COUNTYCC": "H1",
+"COUNTYNS": "00161561",
+"FUNCSTAT": "A",
+"GEOID": "01071",
+"INTPTLAT": "+34.7641140",
+"INTPTLON": "-085.9800556",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Jackson County",
+"OBJECTID": 946,
+"OID": "2759065184704",
+"STATE": "01"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -85.748372,
+"y": 34.914665
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|34.99949|-90.04298": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1949677125,
+"AREAWATER": 74570154,
+"BASENAME": "Shelby",
+"CENTLAT": "+35.1841831",
+"CENTLON": "-089.8940796",
+"COUNTY": "157",
+"COUNTYCC": "H1",
+"COUNTYNS": "01639790",
+"FUNCSTAT": "A",
+"GEOID": "47157",
+"INTPTLAT": "+35.1845529",
+"INTPTLON": "-089.8946125",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Shelby County",
+"OBJECTID": 2673,
+"OID": "27590180019484",
+"STATE": "47"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -90.042976,
+"y": 34.999488
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|35.10737|-101.36288": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2354619569,
+"AREAWATER": 12181682,
+"BASENAME": "Armstrong",
+"CENTLAT": "+34.9648378",
+"CENTLON": "-101.3574087",
+"COUNTY": "011",
+"COUNTYCC": "H1",
+"COUNTYNS": "01383791",
+"FUNCSTAT": "A",
+"GEOID": "48011",
+"INTPTLAT": "+34.9641790",
+"INTPTLON": "-101.3566363",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Armstrong County",
+"OBJECTID": 2881,
+"OID": "27590387554077",
+"STATE": "48"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -101.362882,
+"y": 35.107367
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|35.10916|-89.96851": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1949677125,
+"AREAWATER": 74570154,
+"BASENAME": "Shelby",
+"CENTLAT": "+35.1841831",
+"CENTLON": "-089.8940796",
+"COUNTY": "157",
+"COUNTYCC": "H1",
+"COUNTYNS": "01639790",
+"FUNCSTAT": "A",
+"GEOID": "47157",
+"INTPTLAT": "+35.1845529",
+"INTPTLON": "-089.8946125",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Shelby County",
+"OBJECTID": 2673,
+"OID": "27590180019484",
+"STATE": "47"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -89.968511,
+"y": 35.109164
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|35.18499|-83.91409": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1179842067,
+"AREAWATER": 28813678,
+"BASENAME": "Cherokee",
+"CENTLAT": "+35.1338864",
+"CENTLON": "-084.0635446",
+"COUNTY": "039",
+"COUNTYCC": "H1",
+"COUNTYNS": "01008545",
+"FUNCSTAT": "A",
+"GEOID": "37039",
+"INTPTLAT": "+35.1371499",
+"INTPTLON": "-084.0614491",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Cherokee County",
+"OBJECTID": 2548,
+"OID": "27590757902858",
+"STATE": "37"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -83.914091,
+"y": 35.184987
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|35.31737|-81.82624": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1464475285,
+"AREAWATER": 4693781,
+"BASENAME": "Rutherford",
+"CENTLAT": "+35.4025608",
+"CENTLON": "-081.9197897",
+"COUNTY": "161",
+"COUNTYCC": "H1",
+"COUNTYNS": "01008584",
+"FUNCSTAT": "A",
+"GEOID": "37161",
+"INTPTLAT": "+35.4027220",
+"INTPTLON": "-081.9195986",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Rutherford County",
+"OBJECTID": 462,
+"OID": "27590341814478",
+"STATE": "37"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -81.82624,
+"y": 35.317368
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|35.74380|-95.35640": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2099602356,
+"AREAWATER": 76023688,
+"BASENAME": "Muskogee",
+"CENTLAT": "+35.6160433",
+"CENTLON": "-095.3791884",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "01101838",
+"FUNCSTAT": "A",
+"GEOID": "40101",
+"INTPTLAT": "+35.6175506",
+"INTPTLON": "-095.3839106",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Muskogee County",
+"OBJECTID": 1569,
+"OID": "27590525006271",
+"STATE": "40"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -95.356405,
+"y": 35.743797
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|36.12795|-95.90232": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1476695533,
+"AREAWATER": 43147013,
+"BASENAME": "Tulsa",
+"CENTLAT": "+36.1208852",
+"CENTLON": "-095.9414768",
+"COUNTY": "143",
+"COUNTYCC": "H1",
+"COUNTYNS": "01101859",
+"FUNCSTAT": "A",
+"GEOID": "40143",
+"INTPTLAT": "+36.1203222",
+"INTPTLON": "-095.9418165",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Tulsa County",
+"OBJECTID": 938,
+"OID": "27590739344224",
+"STATE": "40"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -95.902316,
+"y": 36.127949
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|36.29968|-95.31129": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1697286667,
+"AREAWATER": 73073736,
+"BASENAME": "Mayes",
+"CENTLAT": "+36.3018096",
+"CENTLON": "-095.2307841",
+"COUNTY": "097",
+"COUNTYCC": "H1",
+"COUNTYNS": "01101833",
+"FUNCSTAT": "A",
+"GEOID": "40097",
+"INTPTLAT": "+36.3038040",
+"INTPTLON": "-095.2356382",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Mayes County",
+"OBJECTID": 1387,
+"OID": "27590403802261",
+"STATE": "40"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -95.311286,
+"y": 36.299675
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|36.38152|-86.46702": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1371287856,
+"AREAWATER": 35619694,
+"BASENAME": "Sumner",
+"CENTLAT": "+36.4693459",
+"CENTLON": "-086.4604877",
+"COUNTY": "165",
+"COUNTYCC": "H1",
+"COUNTYNS": "01639794",
+"FUNCSTAT": "A",
+"GEOID": "47165",
+"INTPTLAT": "+36.4598021",
+"INTPTLON": "-086.4531852",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Sumner County",
+"OBJECTID": 2383,
+"OID": "27590195717406",
+"STATE": "47"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.467021,
+"y": 36.381524
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|36.40850|-86.37162": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1371287856,
+"AREAWATER": 35619694,
+"BASENAME": "Sumner",
+"CENTLAT": "+36.4693459",
+"CENTLON": "-086.4604877",
+"COUNTY": "165",
+"COUNTYCC": "H1",
+"COUNTYNS": "01639794",
+"FUNCSTAT": "A",
+"GEOID": "47165",
+"INTPTLAT": "+36.4598021",
+"INTPTLON": "-086.4531852",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Sumner County",
+"OBJECTID": 2383,
+"OID": "27590195717406",
+"STATE": "47"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.37162,
+"y": 36.408496
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|37.36175|-77.32526": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1096885411,
+"AREAWATER": 34956374,
+"BASENAME": "Chesterfield",
+"CENTLAT": "+37.3785218",
+"CENTLON": "-077.5868467",
+"COUNTY": "041",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480111",
+"FUNCSTAT": "A",
+"GEOID": "51041",
+"INTPTLAT": "+37.3784338",
+"INTPTLON": "-077.5858474",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Chesterfield County",
+"OBJECTID": 1509,
+"OID": "27590328222602",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.325259,
+"y": 37.361745
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|37.48391|-77.23733": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 605188387,
+"AREAWATER": 28877892,
+"BASENAME": "Henrico",
+"CENTLAT": "+37.5379620",
+"CENTLON": "-077.4055845",
+"COUNTY": "087",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480133",
+"FUNCSTAT": "A",
+"GEOID": "51087",
+"INTPTLAT": "+37.4375205",
+"INTPTLON": "-077.3003330",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Henrico County",
+"OBJECTID": 3115,
+"OID": "27590226573778",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.23733,
+"y": 37.483913
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|37.48529|-77.25018": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 605188387,
+"AREAWATER": 28877892,
+"BASENAME": "Henrico",
+"CENTLAT": "+37.5379620",
+"CENTLON": "-077.4055845",
+"COUNTY": "087",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480133",
+"FUNCSTAT": "A",
+"GEOID": "51087",
+"INTPTLAT": "+37.4375205",
+"INTPTLON": "-077.3003330",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Henrico County",
+"OBJECTID": 3115,
+"OID": "27590226573778",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.250182,
+"y": 37.485289
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|37.51306|-77.31301": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 605188387,
+"AREAWATER": 28877892,
+"BASENAME": "Henrico",
+"CENTLAT": "+37.5379620",
+"CENTLON": "-077.4055845",
+"COUNTY": "087",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480133",
+"FUNCSTAT": "A",
+"GEOID": "51087",
+"INTPTLAT": "+37.4375205",
+"INTPTLON": "-077.3003330",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Henrico County",
+"OBJECTID": 3115,
+"OID": "27590226573778",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.313008,
+"y": 37.513062
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|37.69300|-87.54900": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1130170431,
+"AREAWATER": 75605391,
+"BASENAME": "Henderson",
+"CENTLAT": "+37.7957668",
+"CENTLON": "-087.5730264",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "00516897",
+"FUNCSTAT": "A",
+"GEOID": "21101",
+"INTPTLAT": "+37.7925421",
+"INTPTLON": "-087.5725767",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Henderson County",
+"OBJECTID": 3163,
+"OID": "27590405242351",
+"STATE": "21"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -87.549,
+"y": 37.693
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.27912|-85.73910": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 964745659,
+"AREAWATER": 10694977,
+"BASENAME": "Clark",
+"CENTLAT": "+38.4772063",
+"CENTLON": "-085.7072264",
+"COUNTY": "019",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450340",
+"FUNCSTAT": "A",
+"GEOID": "18019",
+"INTPTLAT": "+38.4762174",
+"INTPTLON": "-085.7111221",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Clark County",
+"OBJECTID": 2394,
+"OID": "27590104230390",
+"STATE": "18"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -85.739097,
+"y": 38.279118
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.74982|-77.53585": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 868329511,
+"AREAWATER": 30896235,
+"BASENAME": "Prince William",
+"CENTLAT": "+38.7015226",
+"CENTLON": "-077.4774161",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480161",
+"FUNCSTAT": "A",
+"GEOID": "51153",
+"INTPTLAT": "+38.7011187",
+"INTPTLON": "-077.4795791",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Prince William County",
+"OBJECTID": 779,
+"OID": "27590285031221",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.535848,
+"y": 38.749819
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.78254|-77.57972": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 868329511,
+"AREAWATER": 30896235,
+"BASENAME": "Prince William",
+"CENTLAT": "+38.7015226",
+"CENTLON": "-077.4774161",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480161",
+"FUNCSTAT": "A",
+"GEOID": "51153",
+"INTPTLAT": "+38.7011187",
+"INTPTLON": "-077.4795791",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Prince William County",
+"OBJECTID": 779,
+"OID": "27590285031221",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.579717,
+"y": 38.782544
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.95587|-77.49719": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.497186,
+"y": 38.955871
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.95678|-77.49778": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.497784,
+"y": 38.956777
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|38.95792|-77.49806": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.498058,
+"y": 38.957917
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.00473|-77.40537": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.405368,
+"y": 39.004733
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.00881|-77.45824": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.458236,
+"y": 39.008806
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01025|-77.46267": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.462671,
+"y": 39.010247
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01042|-77.47516": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.475159,
+"y": 39.010417
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01181|-77.45451": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.45451,
+"y": 39.011806
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01266|-77.46560": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.465604,
+"y": 39.012656
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01305|-77.47309": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.473094,
+"y": 39.013048
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01361|-77.47056": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.470556,
+"y": 39.013608
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01449|-77.47998": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.479977,
+"y": 39.014493
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01542|-77.47827": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.47827,
+"y": 39.015422
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01543|-77.46737": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.467373,
+"y": 39.015433
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01588|-77.45314": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.45314,
+"y": 39.015885
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01675|-77.45201": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.452006,
+"y": 39.016745
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01723|-77.47037": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.470372,
+"y": 39.017225
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01830|-77.47261": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.472611,
+"y": 39.018303
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.01987|-77.47259": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.472592,
+"y": 39.019868
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02302|-77.44979": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.449787,
+"y": 39.023015
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02436|-77.43410": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.4341,
+"y": 39.024356
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02632|-77.43402": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.434019,
+"y": 39.026315
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02636|-77.45087": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.45087,
+"y": 39.026357
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02637|-77.44952": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.44952,
+"y": 39.026368
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02711|-77.45283": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.452829,
+"y": 39.027109
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02791|-77.45750": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.4575,
+"y": 39.027906
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02877|-77.45825": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.458246,
+"y": 39.028774
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02891|-77.42748": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.427478,
+"y": 39.028914
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.02956|-77.45965": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.459655,
+"y": 39.029561
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.03047|-77.42895": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.428945,
+"y": 39.030471
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.03231|-77.42970": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.429702,
+"y": 39.032305
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.03549|-77.45070": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.450699,
+"y": 39.035494
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.03629|-77.44979": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.449795,
+"y": 39.036294
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.05104|-77.53480": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1335776877,
+"AREAWATER": 14472730,
+"BASENAME": "Loudoun",
+"CENTLAT": "+39.0905835",
+"CENTLON": "-077.6356463",
+"COUNTY": "107",
+"COUNTYCC": "H1",
+"COUNTYNS": "01480141",
+"FUNCSTAT": "A",
+"GEOID": "51107",
+"INTPTLAT": "+39.0812000",
+"INTPTLON": "-077.6388976",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Loudoun County",
+"OBJECTID": 787,
+"OID": "27590155269559",
+"STATE": "51"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -77.534801,
+"y": 39.051037
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.12515|-94.55031": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1566219303,
+"AREAWATER": 30100464,
+"BASENAME": "Jackson",
+"CENTLAT": "+39.0084201",
+"CENTLON": "-094.3461502",
+"COUNTY": "095",
+"COUNTYCC": "H1",
+"COUNTYNS": "00758502",
+"FUNCSTAT": "A",
+"GEOID": "29095",
+"INTPTLAT": "+39.0057932",
+"INTPTLON": "-094.3429977",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Jackson County",
+"OBJECTID": 1911,
+"OID": "27590274356842",
+"STATE": "29"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -94.550313,
+"y": 39.125155
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.32263|-94.59809": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1029945880,
+"AREAWATER": 28468708,
+"BASENAME": "Clay",
+"CENTLAT": "+39.3104665",
+"CENTLON": "-094.4209274",
+"COUNTY": "047",
+"COUNTYCC": "H1",
+"COUNTYNS": "00758478",
+"FUNCSTAT": "A",
+"GEOID": "29047",
+"INTPTLAT": "+39.3155512",
+"INTPTLON": "-094.4215024",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Clay County",
+"OBJECTID": 2323,
+"OID": "2759046933991",
+"STATE": "29"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -94.598087,
+"y": 39.322631
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.42819|-75.01846": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1251948167,
+"AREAWATER": 503663247,
+"BASENAME": "Cumberland",
+"CENTLAT": "+39.3280027",
+"CENTLON": "-075.1292810",
+"COUNTY": "011",
+"COUNTYCC": "H1",
+"COUNTYNS": "00882275",
+"FUNCSTAT": "A",
+"GEOID": "34011",
+"INTPTLAT": "+39.3284336",
+"INTPTLON": "-075.1216277",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Cumberland County",
+"OBJECTID": 1594,
+"OID": "27590310260900",
+"STATE": "34"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -75.018457,
+"y": 39.428193
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.43838|-119.52465": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 683238141,
+"AREAWATER": 1881143,
+"BASENAME": "Storey",
+"CENTLAT": "+39.4469639",
+"CENTLON": "-119.5294604",
+"COUNTY": "029",
+"COUNTYCC": "H1",
+"COUNTYNS": "00858642",
+"FUNCSTAT": "A",
+"GEOID": "32029",
+"INTPTLAT": "+39.4383853",
+"INTPTLON": "-119.5246462",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Storey County",
+"OBJECTID": 48,
+"OID": "27590492607205",
+"STATE": "32"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -119.524646,
+"y": 39.438385
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.72703|-82.68311": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1306299917,
+"AREAWATER": 10869536,
+"BASENAME": "Fairfield",
+"CENTLAT": "+39.7515225",
+"CENTLON": "-082.6306244",
+"COUNTY": "045",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074035",
+"FUNCSTAT": "A",
+"GEOID": "39045",
+"INTPTLAT": "+39.7475920",
+"INTPTLON": "-082.6266850",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Fairfield County",
+"OBJECTID": 142,
+"OID": "27590297098381",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.683111,
+"y": 39.727031
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.85208|-82.99484": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1378992893,
+"AREAWATER": 28978544,
+"BASENAME": "Franklin",
+"CENTLAT": "+39.9694926",
+"CENTLON": "-083.0093204",
+"COUNTY": "049",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074037",
+"FUNCSTAT": "A",
+"GEOID": "39049",
+"INTPTLAT": "+39.9698749",
+"INTPTLON": "-083.0090858",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Franklin County",
+"OBJECTID": 2946,
+"OID": "27590472243840",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.994836,
+"y": 39.852077
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|39.98394|-82.98488": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1378992893,
+"AREAWATER": 28978544,
+"BASENAME": "Franklin",
+"CENTLAT": "+39.9694926",
+"CENTLON": "-083.0093204",
+"COUNTY": "049",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074037",
+"FUNCSTAT": "A",
+"GEOID": "39049",
+"INTPTLAT": "+39.9698749",
+"INTPTLON": "-083.0090858",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Franklin County",
+"OBJECTID": 2946,
+"OID": "27590472243840",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.984882,
+"y": 39.983938
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.03311|-86.44815": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1095260019,
+"AREAWATER": 876741,
+"BASENAME": "Boone",
+"CENTLAT": "+40.0508064",
+"CENTLON": "-086.4687137",
+"COUNTY": "011",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450405",
+"FUNCSTAT": "A",
+"GEOID": "18011",
+"INTPTLAT": "+40.0508916",
+"INTPTLON": "-086.4690137",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Boone County",
+"OBJECTID": 2325,
+"OID": "2759066080213",
+"STATE": "18"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.448155,
+"y": 40.033106
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.04869|-76.25609": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2444751643,
+"AREAWATER": 103368820,
+"BASENAME": "Lancaster",
+"CENTLAT": "+40.0422984",
+"CENTLON": "-076.2475797",
+"COUNTY": "071",
+"COUNTYCC": "H1",
+"COUNTYNS": "01209181",
+"FUNCSTAT": "A",
+"GEOID": "42071",
+"INTPTLAT": "+40.0419921",
+"INTPTLON": "-076.2501980",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Lancaster County",
+"OBJECTID": 3160,
+"OID": "27590274782793",
+"STATE": "42"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -76.25609,
+"y": 40.04869
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.05308|-82.75663": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.756634,
+"y": 40.053078
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.05574|-82.75650": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.756501,
+"y": 40.055736
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.06116|-82.76433": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.764329,
+"y": 40.061161
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.06361|-82.75823": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.758227,
+"y": 40.063613
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.06500|-82.75813": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.758131,
+"y": 40.065001
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.06842|-82.75031": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.750313,
+"y": 40.068418
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.09000|-82.77635": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1378992893,
+"AREAWATER": 28978544,
+"BASENAME": "Franklin",
+"CENTLAT": "+39.9694926",
+"CENTLON": "-083.0093204",
+"COUNTY": "049",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074037",
+"FUNCSTAT": "A",
+"GEOID": "39049",
+"INTPTLAT": "+39.9698749",
+"INTPTLON": "-083.0090858",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Franklin County",
+"OBJECTID": 2946,
+"OID": "27590472243840",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.776349,
+"y": 40.09
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.09362|-82.75146": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.751455,
+"y": 40.093616
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.09876|-82.74724": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.747245,
+"y": 40.098762
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.10053|-82.74712": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.747119,
+"y": 40.10053
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.10250|-82.74695": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1767485928,
+"AREAWATER": 12753691,
+"BASENAME": "Licking",
+"CENTLAT": "+40.0915950",
+"CENTLON": "-082.4830713",
+"COUNTY": "089",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074057",
+"FUNCSTAT": "A",
+"GEOID": "39089",
+"INTPTLAT": "+40.0948237",
+"INTPTLON": "-082.4798957",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Licking County",
+"OBJECTID": 446,
+"OID": "27590307319229",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -82.746952,
+"y": 40.102498
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.27233|-112.01506": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 5191527690,
+"AREAWATER": 362177791,
+"BASENAME": "Utah",
+"CENTLAT": "+40.1198259",
+"CENTLON": "-111.6696506",
+"COUNTY": "049",
+"COUNTYCC": "H1",
+"COUNTYNS": "01448038",
+"FUNCSTAT": "A",
+"GEOID": "49049",
+"INTPTLAT": "+40.1204177",
+"INTPTLON": "-111.6685633",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Utah County",
+"OBJECTID": 1839,
+"OID": "27590190526679",
+"STATE": "49"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -112.015058,
+"y": 40.272331
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.31432|-112.01171": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 5191527690,
+"AREAWATER": 362177791,
+"BASENAME": "Utah",
+"CENTLAT": "+40.1198259",
+"CENTLON": "-111.6696506",
+"COUNTY": "049",
+"COUNTYCC": "H1",
+"COUNTYNS": "01448038",
+"FUNCSTAT": "A",
+"GEOID": "49049",
+"INTPTLAT": "+40.1204177",
+"INTPTLON": "-111.6685633",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Utah County",
+"OBJECTID": 1839,
+"OID": "27590190526679",
+"STATE": "49"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -112.011708,
+"y": 40.31432
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|40.81028|-96.67486": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2169269513,
+"AREAWATER": 22850516,
+"BASENAME": "Lancaster",
+"CENTLAT": "+40.7839108",
+"CENTLON": "-096.6877572",
+"COUNTY": "109",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835876",
+"FUNCSTAT": "A",
+"GEOID": "31109",
+"INTPTLAT": "+40.7835474",
+"INTPTLON": "-096.6886584",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Lancaster County",
+"OBJECTID": 2825,
+"OID": "27590111814503",
+"STATE": "31"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.674856,
+"y": 40.810284
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.03117|-85.05777": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1702000555,
+"AREAWATER": 7347951,
+"BASENAME": "Allen",
+"CENTLAT": "+41.0908116",
+"CENTLON": "-085.0665680",
+"COUNTY": "003",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450402",
+"FUNCSTAT": "A",
+"GEOID": "18003",
+"INTPTLAT": "+41.0911322",
+"INTPTLON": "-085.0711206",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Allen County",
+"OBJECTID": 2069,
+"OID": "2759062868403",
+"STATE": "18"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -85.057768,
+"y": 41.031167
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.08399|-76.14337": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2304713195,
+"AREAWATER": 42011609,
+"BASENAME": "Luzerne",
+"CENTLAT": "+41.1769027",
+"CENTLON": "-075.9891728",
+"COUNTY": "079",
+"COUNTYCC": "H1",
+"COUNTYNS": "01209183",
+"FUNCSTAT": "A",
+"GEOID": "42079",
+"INTPTLAT": "+41.1733555",
+"INTPTLON": "-075.9760533",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Luzerne County",
+"OBJECTID": 484,
+"OID": "27590277115518",
+"STATE": "42"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -76.143375,
+"y": 41.083991
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.10357|-96.14791": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 616429135,
+"AREAWATER": 24664758,
+"BASENAME": "Sarpy",
+"CENTLAT": "+41.1129699",
+"CENTLON": "-096.1120332",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835898",
+"FUNCSTAT": "A",
+"GEOID": "31153",
+"INTPTLAT": "+41.1150635",
+"INTPTLON": "-096.1091254",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Sarpy County",
+"OBJECTID": 1604,
+"OID": "27590306483574",
+"STATE": "31"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.147913,
+"y": 41.103572
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.12870|-104.79078": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 6956354985,
+"AREAWATER": 4348085,
+"BASENAME": "Laramie",
+"CENTLAT": "+41.3071287",
+"CENTLON": "-104.6894180",
+"COUNTY": "021",
+"COUNTYCC": "H1",
+"COUNTYNS": "01605075",
+"FUNCSTAT": "A",
+"GEOID": "56021",
+"INTPTLAT": "+41.2928302",
+"INTPTLON": "-104.6603950",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Laramie County",
+"OBJECTID": 1720,
+"OID": "27590229495438",
+"STATE": "56"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -104.790778,
+"y": 41.128702
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.13492|-96.14408": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 616429135,
+"AREAWATER": 24664758,
+"BASENAME": "Sarpy",
+"CENTLAT": "+41.1129699",
+"CENTLON": "-096.1120332",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835898",
+"FUNCSTAT": "A",
+"GEOID": "31153",
+"INTPTLAT": "+41.1150635",
+"INTPTLON": "-096.1091254",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Sarpy County",
+"OBJECTID": 1604,
+"OID": "27590306483574",
+"STATE": "31"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.144082,
+"y": 41.134919
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.14372|-80.88329": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1599556450,
+"AREAWATER": 47773893,
+"BASENAME": "Trumbull",
+"CENTLAT": "+41.3169328",
+"CENTLON": "-080.7612691",
+"COUNTY": "155",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074089",
+"FUNCSTAT": "A",
+"GEOID": "39155",
+"INTPTLAT": "+41.3063744",
+"INTPTLON": "-080.7703998",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Trumbull County",
+"OBJECTID": 1401,
+"OID": "27590375031319",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -80.883293,
+"y": 41.143721
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.16742|-95.79311": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2463812995,
+"AREAWATER": 20356856,
+"BASENAME": "Pottawattamie",
+"CENTLAT": "+41.3366813",
+"CENTLON": "-095.5423487",
+"COUNTY": "155",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465266",
+"FUNCSTAT": "A",
+"GEOID": "19155",
+"INTPTLAT": "+41.3401835",
+"INTPTLON": "-095.5449053",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Pottawattamie County",
+"OBJECTID": 5,
+"OID": "27590387652197",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -95.793108,
+"y": 41.167418
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.33573|-96.08847": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 845735089,
+"AREAWATER": 33157716,
+"BASENAME": "Douglas",
+"CENTLAT": "+41.2953852",
+"CENTLON": "-096.1544421",
+"COUNTY": "055",
+"COUNTYCC": "H1",
+"COUNTYNS": "00835849",
+"FUNCSTAT": "A",
+"GEOID": "31055",
+"INTPTLAT": "+41.2970908",
+"INTPTLON": "-096.1540664",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Douglas County",
+"OBJECTID": 855,
+"OID": "27590317069824",
+"STATE": "31"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -96.088471,
+"y": 41.335728
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.38126|-72.07689": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1549197659,
+"AREAWATER": 216428114,
+"BASENAME": "Southeastern Connecticut",
+"CENTLAT": "+41.4846714",
+"CENTLON": "-072.1006249",
+"COUNTY": "180",
+"COUNTYCC": "H5",
+"COUNTYNS": "02830253",
+"FUNCSTAT": "N",
+"GEOID": "09180",
+"INTPTLAT": "+41.4847688",
+"INTPTLON": "-072.1016655",
+"LSADC": "PL",
+"MTFCC": "G4020",
+"NAME": "Southeastern Connecticut Planning Region",
+"OBJECTID": 1330,
+"OID": "2759030115366161",
+"STATE": "09"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -72.076886,
+"y": 41.381256
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.45827|-83.63622": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1598454608,
+"AREAWATER": 8706880,
+"BASENAME": "Wood",
+"CENTLAT": "+41.3615673",
+"CENTLON": "-083.6231148",
+"COUNTY": "173",
+"COUNTYCC": "H1",
+"COUNTYNS": "01074098",
+"FUNCSTAT": "A",
+"GEOID": "39173",
+"INTPTLAT": "+41.3601834",
+"INTPTLON": "-083.6226821",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Wood County",
+"OBJECTID": 807,
+"OID": "27590336750325",
+"STATE": "39"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -83.636217,
+"y": 41.458267
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.48472|-93.76192": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1475407677,
+"AREAWATER": 8645722,
+"BASENAME": "Warren",
+"CENTLAT": "+41.3341970",
+"CENTLON": "-093.5614417",
+"COUNTY": "181",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465279",
+"FUNCSTAT": "A",
+"GEOID": "19181",
+"INTPTLAT": "+41.3324459",
+"INTPTLON": "-093.5687512",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Warren County",
+"OBJECTID": 1212,
+"OID": "27590370715767",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -93.761921,
+"y": 41.484719
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.49475|-93.78702": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1475407677,
+"AREAWATER": 8645722,
+"BASENAME": "Warren",
+"CENTLAT": "+41.3341970",
+"CENTLON": "-093.5614417",
+"COUNTY": "181",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465279",
+"FUNCSTAT": "A",
+"GEOID": "19181",
+"INTPTLAT": "+41.3324459",
+"INTPTLON": "-093.5687512",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Warren County",
+"OBJECTID": 1212,
+"OID": "27590370715767",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -93.78702,
+"y": 41.49475
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.55432|-72.57832": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1098469074,
+"AREAWATER": 241074264,
+"BASENAME": "Lower Connecticut River Valley",
+"CENTLAT": "+41.4205818",
+"CENTLON": "-072.4920484",
+"COUNTY": "130",
+"COUNTYCC": "H5",
+"COUNTYNS": "02830246",
+"FUNCSTAT": "N",
+"GEOID": "09130",
+"INTPTLAT": "+41.4203071",
+"INTPTLON": "-072.4935251",
+"LSADC": "PL",
+"MTFCC": "G4020",
+"NAME": "Lower Connecticut River Valley Planning Region",
+"OBJECTID": 1325,
+"OID": "2759030115366156",
+"STATE": "09"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -72.578323,
+"y": 41.554321
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.57695|-72.10461": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1549197659,
+"AREAWATER": 216428114,
+"BASENAME": "Southeastern Connecticut",
+"CENTLAT": "+41.4846714",
+"CENTLON": "-072.1006249",
+"COUNTY": "180",
+"COUNTYCC": "H5",
+"COUNTYNS": "02830253",
+"FUNCSTAT": "N",
+"GEOID": "09180",
+"INTPTLAT": "+41.4847688",
+"INTPTLON": "-072.1016655",
+"LSADC": "PL",
+"MTFCC": "G4020",
+"NAME": "Southeastern Connecticut Planning Region",
+"OBJECTID": 1330,
+"OID": "2759030115366161",
+"STATE": "09"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -72.104609,
+"y": 41.576946
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.60957|-87.16966": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1082907699,
+"AREAWATER": 268619698,
+"BASENAME": "Porter",
+"CENTLAT": "+41.5085493",
+"CENTLON": "-087.0733011",
+"COUNTY": "127",
+"COUNTYCC": "H1",
+"COUNTYNS": "00450382",
+"FUNCSTAT": "A",
+"GEOID": "18127",
+"INTPTLAT": "+41.5095056",
+"INTPTLON": "-087.0715064",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Porter County",
+"OBJECTID": 2277,
+"OID": "27590137319191",
+"STATE": "18"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -87.169663,
+"y": 41.609567
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.66705|-93.50656": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1483337984,
+"AREAWATER": 49645905,
+"BASENAME": "Polk",
+"CENTLAT": "+41.6853128",
+"CENTLON": "-093.5733953",
+"COUNTY": "153",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465265",
+"FUNCSTAT": "A",
+"GEOID": "19153",
+"INTPTLAT": "+41.6842756",
+"INTPTLON": "-093.5682448",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Polk County",
+"OBJECTID": 1795,
+"OID": "27590369222758",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -93.506565,
+"y": 41.667052
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.69377|-86.46052": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1185646678,
+"AREAWATER": 9336373,
+"BASENAME": "St. Joseph",
+"CENTLAT": "+41.6166848",
+"CENTLON": "-086.2898730",
+"COUNTY": "141",
+"COUNTYCC": "H1",
+"COUNTYNS": "00452855",
+"FUNCSTAT": "A",
+"GEOID": "18141",
+"INTPTLAT": "+41.6177233",
+"INTPTLON": "-086.2880476",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "St. Joseph County",
+"OBJECTID": 729,
+"OID": "27590345874630",
+"STATE": "18"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -86.460524,
+"y": 41.693774
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.71245|-71.82225": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1434595317,
+"AREAWATER": 23973786,
+"BASENAME": "Northeastern Connecticut",
+"CENTLAT": "+41.8267935",
+"CENTLON": "-071.9767657",
+"COUNTY": "150",
+"COUNTYCC": "H5",
+"COUNTYNS": "02830250",
+"FUNCSTAT": "N",
+"GEOID": "09150",
+"INTPTLAT": "+41.8423749",
+"INTPTLON": "-071.9726550",
+"LSADC": "PL",
+"MTFCC": "G4020",
+"NAME": "Northeastern Connecticut Planning Region",
+"OBJECTID": 1327,
+"OID": "2759030115366158",
+"STATE": "09"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -71.822251,
+"y": 41.712448
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.88257|-71.89481": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1434595317,
+"AREAWATER": 23973786,
+"BASENAME": "Northeastern Connecticut",
+"CENTLAT": "+41.8267935",
+"CENTLON": "-071.9767657",
+"COUNTY": "150",
+"COUNTYCC": "H5",
+"COUNTYNS": "02830250",
+"FUNCSTAT": "N",
+"GEOID": "09150",
+"INTPTLAT": "+41.8423749",
+"INTPTLON": "-071.9726550",
+"LSADC": "PL",
+"MTFCC": "G4020",
+"NAME": "Northeastern Connecticut Planning Region",
+"OBJECTID": 1327,
+"OID": "2759030115366158",
+"STATE": "09"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -71.894814,
+"y": 41.882568
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.88930|-88.73103": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1635155510,
+"AREAWATER": 8560426,
+"BASENAME": "DeKalb",
+"CENTLAT": "+41.8932210",
+"CENTLON": "-088.7703255",
+"COUNTY": "037",
+"COUNTYCC": "H1",
+"COUNTYNS": "00422190",
+"FUNCSTAT": "A",
+"GEOID": "17037",
+"INTPTLAT": "+41.8946152",
+"INTPTLON": "-088.7689250",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "DeKalb County",
+"OBJECTID": 3202,
+"OID": "27590177657988",
+"STATE": "17"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -88.73103,
+"y": 41.889299
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.90559|-91.75108": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1857054773,
+"AREAWATER": 19828878,
+"BASENAME": "Linn",
+"CENTLAT": "+42.0787895",
+"CENTLON": "-091.5990218",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465245",
+"FUNCSTAT": "A",
+"GEOID": "19113",
+"INTPTLAT": "+42.0760741",
+"INTPTLON": "-091.5962062",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Linn County",
+"OBJECTID": 392,
+"OID": "27590362163629",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -91.751082,
+"y": 41.905594
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.92195|-91.71563": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1857054773,
+"AREAWATER": 19828878,
+"BASENAME": "Linn",
+"CENTLAT": "+42.0787895",
+"CENTLON": "-091.5990218",
+"COUNTY": "113",
+"COUNTYCC": "H1",
+"COUNTYNS": "00465245",
+"FUNCSTAT": "A",
+"GEOID": "19113",
+"INTPTLAT": "+42.0760741",
+"INTPTLON": "-091.5962062",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Linn County",
+"OBJECTID": 392,
+"OID": "27590362163629",
+"STATE": "19"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -91.71563,
+"y": 41.921946
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|41.97732|-87.96321": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 849256518,
+"AREAWATER": 21986094,
+"BASENAME": "DuPage",
+"CENTLAT": "+41.8519002",
+"CENTLON": "-088.0855774",
+"COUNTY": "043",
+"COUNTYCC": "H1",
+"COUNTYNS": "00422191",
+"FUNCSTAT": "A",
+"GEOID": "17043",
+"INTPTLAT": "+41.8520577",
+"INTPTLON": "-088.0860389",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "DuPage County",
+"OBJECTID": 150,
+"OID": "27590198969944",
+"STATE": "17"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -87.963209,
+"y": 41.977322
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|42.67489|-87.89485": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 861465355,
+"AREAWATER": 1190175264,
+"BASENAME": "Racine",
+"CENTLAT": "+42.7517276",
+"CENTLON": "-087.6961270",
+"COUNTY": "101",
+"COUNTYCC": "H1",
+"COUNTYNS": "01581111",
+"FUNCSTAT": "A",
+"GEOID": "55101",
+"INTPTLAT": "+42.7803991",
+"INTPTLON": "-087.7715046",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Racine County",
+"OBJECTID": 2211,
+"OID": "27590486236165",
+"STATE": "55"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -87.894854,
+"y": 42.674891
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|43.07483|-78.94481": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1352876142,
+"AREAWATER": 1598772310,
+"BASENAME": "Niagara",
+"CENTLAT": "+43.3358900",
+"CENTLON": "-078.7709069",
+"COUNTY": "063",
+"COUNTYCC": "H1",
+"COUNTYNS": "00974130",
+"FUNCSTAT": "A",
+"GEOID": "36063",
+"INTPTLAT": "+43.2726719",
+"INTPTLON": "-078.8129431",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Niagara County",
+"OBJECTID": 2090,
+"OID": "27590106178348",
+"STATE": "36"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -78.944809,
+"y": 43.074831
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|43.08218|-79.03078": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1352876142,
+"AREAWATER": 1598772310,
+"BASENAME": "Niagara",
+"CENTLAT": "+43.3358900",
+"CENTLON": "-078.7709069",
+"COUNTY": "063",
+"COUNTYCC": "H1",
+"COUNTYNS": "00974130",
+"FUNCSTAT": "A",
+"GEOID": "36063",
+"INTPTLAT": "+43.2726719",
+"INTPTLON": "-078.8129431",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Niagara County",
+"OBJECTID": 2090,
+"OID": "27590106178348",
+"STATE": "36"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -79.030778,
+"y": 43.082179
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|43.34894|-78.60336": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1352876142,
+"AREAWATER": 1598772310,
+"BASENAME": "Niagara",
+"CENTLAT": "+43.3358900",
+"CENTLON": "-078.7709069",
+"COUNTY": "063",
+"COUNTYCC": "H1",
+"COUNTYNS": "00974130",
+"FUNCSTAT": "A",
+"GEOID": "36063",
+"INTPTLAT": "+43.2726719",
+"INTPTLON": "-078.8129431",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Niagara County",
+"OBJECTID": 2090,
+"OID": "27590106178348",
+"STATE": "36"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -78.603357,
+"y": 43.34894
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|43.45923|-116.42108": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2725324952,
+"AREAWATER": 22028760,
+"BASENAME": "Ada",
+"CENTLAT": "+43.4507085",
+"CENTLON": "-116.2408880",
+"COUNTY": "001",
+"COUNTYCC": "H1",
+"COUNTYNS": "00395066",
+"FUNCSTAT": "A",
+"GEOID": "16001",
+"INTPTLAT": "+43.4514764",
+"INTPTLON": "-116.2443759",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Ada County",
+"OBJECTID": 96,
+"OID": "27590339374049",
+"STATE": "16"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -116.421077,
+"y": 43.459233
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|43.46811|-88.83090": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2268049949,
+"AREAWATER": 81331197,
+"BASENAME": "Dodge",
+"CENTLAT": "+43.4161706",
+"CENTLON": "-088.7075198",
+"COUNTY": "027",
+"COUNTYCC": "H1",
+"COUNTYNS": "01581073",
+"FUNCSTAT": "A",
+"GEOID": "55027",
+"INTPTLAT": "+43.4296276",
+"INTPTLON": "-088.7019394",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dodge County",
+"OBJECTID": 1854,
+"OID": "275901917045593",
+"STATE": "55"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -88.8309,
+"y": 43.468105
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|44.29909|-120.87944": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 7715399810,
+"AREAWATER": 20995585,
+"BASENAME": "Crook",
+"CENTLAT": "+44.1420940",
+"CENTLON": "-120.3556433",
+"COUNTY": "013",
+"COUNTYCC": "H1",
+"COUNTYNS": "01155128",
+"FUNCSTAT": "A",
+"GEOID": "41013",
+"INTPTLAT": "+44.1630537",
+"INTPTLON": "-120.3715849",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Crook County",
+"OBJECTID": 311,
+"OID": "27590254151731",
+"STATE": "41"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -120.879444,
+"y": 44.29909
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|44.73882|-93.05700": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1457031073,
+"AREAWATER": 62980948,
+"BASENAME": "Dakota",
+"CENTLAT": "+44.6718022",
+"CENTLON": "-093.0654087",
+"COUNTY": "037",
+"COUNTYCC": "H1",
+"COUNTYNS": "00659464",
+"FUNCSTAT": "A",
+"GEOID": "27037",
+"INTPTLAT": "+44.6708930",
+"INTPTLON": "-093.0624813",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dakota County",
+"OBJECTID": 2267,
+"OID": "27590516837321",
+"STATE": "27"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -93.057005,
+"y": 44.73882
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|45.55695|-122.93194": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 1875855611,
+"AREAWATER": 6118186,
+"BASENAME": "Washington",
+"CENTLAT": "+45.5600117",
+"CENTLON": "-123.0980256",
+"COUNTY": "067",
+"COUNTYCC": "H1",
+"COUNTYNS": "01155137",
+"FUNCSTAT": "A",
+"GEOID": "41067",
+"INTPTLAT": "+45.5535419",
+"INTPTLON": "-123.0976146",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Washington County",
+"OBJECTID": 638,
+"OID": "27590245463142",
+"STATE": "41"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -122.931942,
+"y": 45.556953
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|45.59839|-121.15241": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 6167070396,
+"AREAWATER": 35741909,
+"BASENAME": "Wasco",
+"CENTLAT": "+45.1594465",
+"CENTLON": "-121.1674564",
+"COUNTY": "065",
+"COUNTYCC": "H1",
+"COUNTYNS": "01155136",
+"FUNCSTAT": "A",
+"GEOID": "41065",
+"INTPTLAT": "+45.1645359",
+"INTPTLON": "-121.1650693",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Wasco County",
+"OBJECTID": 1349,
+"OID": "27590449610211",
+"STATE": "41"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -121.152411,
+"y": 45.598386
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|45.62317|-121.20666": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 6167070396,
+"AREAWATER": 35741909,
+"BASENAME": "Wasco",
+"CENTLAT": "+45.1594465",
+"CENTLON": "-121.1674564",
+"COUNTY": "065",
+"COUNTYCC": "H1",
+"COUNTYNS": "01155136",
+"FUNCSTAT": "A",
+"GEOID": "41065",
+"INTPTLAT": "+45.1645359",
+"INTPTLON": "-121.1650693",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Wasco County",
+"OBJECTID": 1349,
+"OID": "27590449610211",
+"STATE": "41"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -121.206664,
+"y": 45.623168
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|46.00614|-98.56874": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 2930554389,
+"AREAWATER": 27619630,
+"BASENAME": "Dickey",
+"CENTLAT": "+46.1103098",
+"CENTLON": "-098.5046997",
+"COUNTY": "021",
+"COUNTYCC": "H1",
+"COUNTYNS": "01035622",
+"FUNCSTAT": "A",
+"GEOID": "38021",
+"INTPTLAT": "+46.1077559",
+"INTPTLON": "-098.4965182",
+"LSADC": "06",
+"MTFCC": "G4020",
+"NAME": "Dickey County",
+"OBJECTID": 1972,
+"OID": "27590291217317",
+"STATE": "38"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -98.568736,
+"y": 46.006143
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+},
+"pt|60.54047|-145.74079": {
+"result": {
+"geographies": {
+"Counties": [
+{
+"AREALAND": 24797735465,
+"AREAWATER": 14538719979,
+"BASENAME": "Chugach",
+"CENTLAT": "+60.6152777",
+"CENTLON": "-146.1192225",
+"COUNTY": "063",
+"COUNTYCC": "H5",
+"COUNTYNS": "02804400",
+"FUNCSTAT": "S",
+"GEOID": "02063",
+"INTPTLAT": "+60.4884737",
+"INTPTLON": "-146.2030904",
+"LSADC": "05",
+"MTFCC": "G4020",
+"NAME": "Chugach Census Area",
+"OBJECTID": 784,
+"OID": "2759015921805707",
+"STATE": "02"
+}
+]
+},
+"input": {
+"benchmark": {
+"benchmarkDescription": "Public Address Ranges - Current Benchmark",
+"benchmarkName": "Public_AR_Current",
+"id": "4",
+"isDefault": true
+},
+"location": {
+"x": -145.74079,
+"y": 60.54047
+},
+"vintage": {
+"id": "4",
+"isDefault": true,
+"vintageDescription": "Current Vintage - Current Benchmark",
+"vintageName": "Current_Current"
+}
+}
+}
+}
+}
