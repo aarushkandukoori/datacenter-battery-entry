@@ -4,6 +4,10 @@ A first-pass dataset of US data center openings built only from public sources, 
 storage entry in EIA Form 860. Every data center row carries its own source URL, a location
 confidence and a date confidence.
 
+Explorer page - https://aarushkandukoori.github.io/datacenter-battery-entry/ (pick a site and a linking rule)
+
+[![Explorer walk-through](docs/video/datacenter-battery-explorer-preview.gif)](https://aarushkandukoori.github.io/datacenter-battery-entry/video/)
+
 ![Map](figures/map.png)
 
 ## What is in it
@@ -18,6 +22,7 @@ confidence and a date confidence.
 | `data/event_time_panel.csv` | per site, rule and year 2015-2030 - MW entering and its share of the US total that year |
 | `data/osm_datacenters_all.csv` | all 1,880 US data center features in OpenStreetMap (dated or not), the location layer |
 | `results/key_numbers.json` | every number quoted in the write-up |
+| `docs/index.html` | the explorer page (built by `scripts/make_explorer.py`) |
 
 ## The three sources of dates
 
